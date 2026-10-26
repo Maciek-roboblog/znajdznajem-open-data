@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "lublin",
-    "generated_at": "2026-10-19T05:11:09.817576+02:00",
+    "generated_at": "2026-10-26T05:04:33.930718+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-10-19T04:49:21.698440+02:00",
+    "data_as_of": "2026-10-26T04:53:46.696371+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,7 +29,7 @@
       }
     },
     "overview": {
-      "total_offers": 6690,
+      "total_offers": 6874,
       "avg_price": 1876,
       "median_price": 1900,
       "min_price": 500,
@@ -40,44 +40,51 @@
     "districts": [
       {
         "name": "Sławin",
-        "offer_count": 93,
-        "avg_price": 2610,
+        "offer_count": 99,
+        "avg_price": 2579,
         "min_price": 600,
         "max_price": 6000
       },
       {
         "name": "Śródmieście",
-        "offer_count": 440,
-        "avg_price": 2571,
+        "offer_count": 449,
+        "avg_price": 2569,
         "min_price": 650,
         "max_price": 11792
       },
       {
+        "name": "Węglin Południowy",
+        "offer_count": 116,
+        "avg_price": 2400,
+        "min_price": 800,
+        "max_price": 3750
+      },
+      {
         "name": "Stare Miasto",
-        "offer_count": 141,
-        "avg_price": 2403,
+        "offer_count": 143,
+        "avg_price": 2390,
         "min_price": 690,
         "max_price": 8500
       },
       {
         "name": "Za Cukrownią",
-        "offer_count": 28,
-        "avg_price": 2398,
+        "offer_count": 29,
+        "avg_price": 2373,
         "min_price": 800,
         "max_price": 9000
       },
       {
-        "name": "Węglin Południowy",
-        "offer_count": 116,
-        "avg_price": 2390,
-        "min_price": 800,
-        "max_price": 3750
+        "name": "Czechów Południowy",
+        "offer_count": 193,
+        "avg_price": 2355,
+        "min_price": 600,
+        "max_price": 5000
       },
       {
-        "name": "Czechów Południowy",
-        "offer_count": 190,
-        "avg_price": 2347,
-        "min_price": 600,
+        "name": "Ponikwoda",
+        "offer_count": 111,
+        "avg_price": 2335,
+        "min_price": 700,
         "max_price": 5000
       },
       {
@@ -88,46 +95,46 @@
         "max_price": 3000
       },
       {
-        "name": "Czechów Północny",
-        "offer_count": 91,
-        "avg_price": 2326,
-        "min_price": 750,
-        "max_price": 5500
-      },
-      {
         "name": "Wieniawa",
-        "offer_count": 251,
-        "avg_price": 2320,
+        "offer_count": 257,
+        "avg_price": 2318,
         "min_price": 700,
         "max_price": 7900
       },
       {
-        "name": "Wrotków",
-        "offer_count": 112,
-        "avg_price": 2311,
-        "min_price": 800,
-        "max_price": 3800
-      },
-      {
-        "name": "Ponikwoda",
-        "offer_count": 107,
-        "avg_price": 2310,
-        "min_price": 700,
-        "max_price": 5000
-      },
-      {
-        "name": "Konstantynów",
-        "offer_count": 66,
-        "avg_price": 2308,
+        "name": "Czechów Północny",
+        "offer_count": 94,
+        "avg_price": 2317,
         "min_price": 750,
         "max_price": 5500
       },
       {
+        "name": "Konstantynów",
+        "offer_count": 71,
+        "avg_price": 2310,
+        "min_price": 750,
+        "max_price": 5500
+      },
+      {
+        "name": "Wrotków",
+        "offer_count": 112,
+        "avg_price": 2307,
+        "min_price": 800,
+        "max_price": 3800
+      },
+      {
         "name": "Sławinek",
-        "offer_count": 83,
-        "avg_price": 2294,
+        "offer_count": 85,
+        "avg_price": 2299,
         "min_price": 600,
         "max_price": 5900
+      },
+      {
+        "name": "Kośminek",
+        "offer_count": 62,
+        "avg_price": 2287,
+        "min_price": 700,
+        "max_price": 3500
       },
       {
         "name": "Szerokie",
@@ -135,13 +142,6 @@
         "avg_price": 2282,
         "min_price": 1400,
         "max_price": 4500
-      },
-      {
-        "name": "Kośminek",
-        "offer_count": 61,
-        "avg_price": 2268,
-        "min_price": 700,
-        "max_price": 3500
       },
       {
         "name": "Węglin Północny",
@@ -152,57 +152,57 @@
       },
       {
         "name": "Czuby Północne",
-        "offer_count": 95,
-        "avg_price": 2241,
+        "offer_count": 97,
+        "avg_price": 2252,
         "min_price": 850,
         "max_price": 4200
       },
       {
         "name": "Dziesiąta",
-        "offer_count": 100,
-        "avg_price": 2190,
+        "offer_count": 105,
+        "avg_price": 2192,
         "min_price": 600,
         "max_price": 5000
       },
       {
         "name": "Czuby Południowe",
-        "offer_count": 63,
-        "avg_price": 2173,
+        "offer_count": 66,
+        "avg_price": 2155,
         "min_price": 850,
         "max_price": 3700
       },
       {
         "name": "Rury",
-        "offer_count": 220,
-        "avg_price": 2130,
+        "offer_count": 221,
+        "avg_price": 2145,
         "min_price": 600,
-        "max_price": 4500
+        "max_price": 4800
       },
       {
         "name": "Bronowice",
-        "offer_count": 103,
-        "avg_price": 2062,
+        "offer_count": 104,
+        "avg_price": 2054,
         "min_price": 710,
         "max_price": 4500
       },
       {
-        "name": "LSM",
-        "offer_count": 298,
-        "avg_price": 2042,
-        "min_price": 600,
-        "max_price": 4300
-      },
-      {
         "name": "Kalinowszczyzna",
         "offer_count": 101,
-        "avg_price": 2022,
+        "avg_price": 2039,
         "min_price": 850,
         "max_price": 3700
       },
       {
+        "name": "LSM",
+        "offer_count": 302,
+        "avg_price": 2035,
+        "min_price": 600,
+        "max_price": 4300
+      },
+      {
         "name": "Tatary",
-        "offer_count": 23,
-        "avg_price": 1869,
+        "offer_count": 24,
+        "avg_price": 1862,
         "min_price": 1300,
         "max_price": 2650
       }
@@ -210,32 +210,32 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 1128,
-        "avg_price": 1864,
+        "offer_count": 1166,
+        "avg_price": 1860,
         "median_price": 1900,
         "avg_area": 30,
         "price_per_m2": 69
       },
       {
         "rooms": 2,
-        "offer_count": 2558,
-        "avg_price": 2163,
+        "offer_count": 2636,
+        "avg_price": 2164,
         "median_price": 2200,
         "avg_area": 43,
         "price_per_m2": 56
       },
       {
         "rooms": 3,
-        "offer_count": 1662,
-        "avg_price": 1979,
+        "offer_count": 1712,
+        "avg_price": 1975,
         "median_price": 1900,
         "avg_area": 54,
         "price_per_m2": 48
       },
       {
         "rooms": 4,
-        "offer_count": 476,
-        "avg_price": 1631,
+        "offer_count": 484,
+        "avg_price": 1619,
         "median_price": 1000,
         "avg_area": 62,
         "price_per_m2": 49
@@ -243,8 +243,8 @@
       {
         "rooms": 5,
         "offer_count": 89,
-        "avg_price": 1090,
-        "median_price": 900,
+        "avg_price": 1089,
+        "median_price": 899,
         "avg_area": 33,
         "price_per_m2": 65
       }
@@ -252,66 +252,66 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 5205,
-        "pct": 77.8
+        "offer_count": 5338,
+        "pct": 77.7
       },
       {
         "source": "otodom",
-        "offer_count": 807,
-        "pct": 12.1
+        "offer_count": 844,
+        "pct": 12.3
       },
       {
         "source": "gratka",
         "offer_count": 307,
-        "pct": 4.6
+        "pct": 4.5
       },
       {
         "source": "morizon",
-        "offer_count": 247,
+        "offer_count": 251,
         "pct": 3.7
       },
       {
         "source": "domiporta",
-        "offer_count": 124,
+        "offer_count": 134,
         "pct": 1.9
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 1397
+        "count": 1435
       },
       {
         "price": 1000,
-        "count": 1089
+        "count": 1103
       },
       {
         "price": 1500,
-        "count": 1015
+        "count": 1047
       },
       {
         "price": 2000,
-        "count": 1391
+        "count": 1445
       },
       {
         "price": 2500,
-        "count": 1139
+        "count": 1178
       },
       {
         "price": 3000,
-        "count": 409
+        "count": 413
       },
       {
         "price": 3500,
-        "count": 142
+        "count": 145
       },
       {
         "price": 4000,
-        "count": 41
+        "count": 40
       },
       {
         "price": 4500,
-        "count": 30
+        "count": 31
       },
       {
         "price": 5000,
@@ -354,87 +354,75 @@
         "count": 1
       }
     ],
-    "insights": [
-      {
-        "type": "freshness_signal",
-        "text": "137 nowych ofert w Lublinie w ostatnich 7 dniach — 46% mniej niż średnia 4-tygodniowa.",
-        "magnitude": 45.8498023715415,
-        "evidence": {
-          "last_7d_new": 137,
-          "trailing_28d_new": 1012,
-          "weekly_avg_28d": 253.0,
-          "delta_pct": -45.85
-        }
-      }
-    ]
+    "insights": []
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-10-13",
+        "date": "2026-10-20",
         "day_name": "Wt",
-        "new_offers": 40
+        "new_offers": 37
       },
       {
-        "date": "2026-10-14",
+        "date": "2026-10-21",
         "day_name": "Sr",
-        "new_offers": 40
+        "new_offers": 46
       },
       {
-        "date": "2026-10-15",
+        "date": "2026-10-22",
         "day_name": "Cz",
-        "new_offers": 25
+        "new_offers": 39
       },
       {
-        "date": "2026-10-16",
+        "date": "2026-10-23",
         "day_name": "Pt",
-        "new_offers": 25
+        "new_offers": 53
       },
       {
-        "date": "2026-10-17",
+        "date": "2026-10-24",
         "day_name": "So",
-        "new_offers": 19
+        "new_offers": 34
       },
       {
-        "date": "2026-10-18",
+        "date": "2026-10-25",
         "day_name": "Nd",
-        "new_offers": 18
+        "new_offers": 31
       },
       {
-        "date": "2026-10-19",
+        "date": "2026-10-26",
         "day_name": "Pn",
-        "new_offers": 10
+        "new_offers": 5
       }
     ],
-    "total_offers": 12590,
-    "active_offers": 6696,
-    "inactive_offers": 2917,
+    "total_offers": 12883,
+    "active_offers": 6875,
+    "inactive_offers": 2916,
     "active_rate_pct": 77,
     "source_activity_7d": [
       {
         "source": "otodom",
-        "count": 35,
-        "daily_avg": 5.0
+        "count": 67,
+        "daily_avg": 9.6
       },
       {
         "source": "olx",
-        "count": 133,
-        "daily_avg": 19.0
+        "count": 172,
+        "daily_avg": 24.6
       },
       {
         "source": "gratka",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 21,
+        "daily_avg": 3.0
       },
       {
         "source": "morizon",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 21,
+        "daily_avg": 3.0
       },
       {
         "source": "domiporta",
-        "count": 18,
-        "daily_avg": 2.6
+        "count": 25,
+        "daily_avg": 3.6
       }
     ]
   }
