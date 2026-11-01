@@ -1,0 +1,370 @@
+{
+  "city_slug": "warszawa",
+  "generated_at": "2026-11-01T03:02:32.075660+01:00",
+  "observation_mode": "snapshot",
+  "data_as_of_basis": "latest_source_change",
+  "data_as_of": "2026-11-01T02:34:48.919567+01:00",
+  "price_sample": {
+    "scope": "price_analysis_band",
+    "min_price": 500,
+    "max_price": 15000
+  },
+  "definition": {
+    "status": "known",
+    "version": "2026-09-18.1",
+    "sha256": "c46587440ba7c7e77b1c83327cf5dff01cb613d98c8e6e226d4d13f8d80301d2",
+    "content": {
+      "active_offer": "Aktywna oferta to ogłoszenie najmu, które nadal spełnia warunki widoczności publicznej: ma flagę is_active=True, nie ma daty dezaktywacji (deactivated_at IS NULL), dotyczy najmu, ma co najmniej jedno zdjęcie i wiarygodną cenę miesięczną. Odrzucamy duplikaty, sprzedaż, podejrzane ceny, oszustwa, błędne przypisanie do miasta oraz rekordy spoza podaży: ogłoszenia popytowe, lokale niemieszkalne (biura, garaże), hostele, kwatery pracownicze i prywatne akademiki. Bieżący licznik aktywnych ofert, mediany cen i widoki aktualnej podaży korzystają z pełnego filtra. Historyczne szeregi napływu i archiwum zachowują także później wygasłe ogłoszenia; wykluczają ceny oznaczone jako podejrzane i rozpoznane lokale niemieszkalne, ale nie stosują wstecz wszystkich dzisiejszych kryteriów widoczności. Gdy źródło przestaje pokazywać ogłoszenie, właściciel je zamyka albo kolejny skan potwierdza brak oferty, wpis jest dezaktywowany i przestaje wpływać na statystyki aktywnego rynku. Aktywność nie jest jednak gwarancją, że właściciel odpowie, że cena nie zmieni się po kontakcie albo że portal nie usunie ogłoszenia chwilę później. To definicja liczenia danych, a nie obietnica dostępności konkretnego lokalu. Oferta wygasła może pozostać widoczna historycznie, ale nie zwiększa już aktywnej podaży.",
+      "report_statistics": "Raport cen jest odczytem próby aktywnych publicznych ofert najmu w chwili generowania, po wykluczeniu rozpoznanych duplikatów i z zakresem czynszu wskazanym w raporcie (obecnie 500–15 000 zł). Nie jest losową próbą całego rynku. Mediana miasta dotyczy cen jego ofert. Krajowa średnia median miejskich to suma median miast pomnożonych przez liczbę ofert miasta, podzielona przez sumę tych liczebności; nie jest medianą wszystkich ofert. Krajowa cena za m² to nieważona średnia miejskich średnich: każde uwzględnione miasto ma taką samą wagę. W mieście liczymy średnią z ilorazów czynszu i dodatniej powierzchni; oferty bez powierzchni nie wchodzą do tego wskaźnika, ale mogą wchodzić do liczebności i mediany. Wskaźniki miast publikujemy od 10 ofert. Miesiąc archiwum jest etykietą zapisanego odczytu, nie pełnym okresem obserwacji ani średnią miesięczną. Data generowania oznacza zapis próby, a najnowsza zmiana źródłowa nie potwierdza świeżości wszystkich ofert.",
+      "active_source": "Liczba źródeł oznacza liczbę źródeł ogłoszeniowych, które są włączone w produkcyjnym monitoringu i mogą zasilać publiczne dane Znajdź Najem. Liczymy portale i nazwane kanały źródłowe, a nie zadania techniczne, subdomenę, miasto ani typ zapytania. OLX to jedno źródło, Otodom to jedno źródło, Gratka, Morizon, KRN, Adresowo i Nieruchomości-Online liczą się osobno, a Facebook Groups i Facebook Marketplace liczymy jako dwa kanały tej samej platformy. Taka definicja zapobiega zawyżaniu trust-bara przez równoległe zadania, retry albo osobne kolejki dla tego samego portalu. Portal może być wliczony do zestawu źródeł nawet wtedy, gdy w danym mieście chwilowo nie zwrócił nowych ofert; odrębne raporty operacyjne pokazują ostatni scrape, błędy i liczbę pobranych ogłoszeń. Dla użytkownika ta liczba mówi, ile niezależnych miejsc rynku monitorujemy, a nie ile ogłoszeń pochodzi z każdego z nich. Nazwy źródeł są normalizowane, żeby ten sam portal nie występował pod kilkoma technicznymi etykietami.",
+      "new_last_7_days": "Nowa oferta w ostatnich 7 dniach to ogłoszenie, którego pierwsze pojawienie się w naszym systemie mieści się w rolującym oknie siedmiu dób liczonym od momentu generowania statystyki. Technicznie używamy daty pierwszego skanu (first_seen_at), a nie daty deklarowanej przez portal. Etykiety „Nowa oferta 7d” oraz „+X w ostatnich 7 dniach” odnoszą się do tego okna; populację bieżącą lub historyczną wskazuje dany widok. Jeśli ogłoszenie było widziane wcześniej, a potem zostało wznowione albo zmieniło cenę, nie staje się automatycznie nową ofertą; traktujemy je jako aktualizację istniejącego wpisu, o ile deduplikacja rozpozna ten sam lokal. Bieżący licznik świeżej podaży obejmuje wyłącznie oferty nadal przechodzące pełny filtr publiczny. Wykresy historycznego napływu i prędkości zachowują również oferty, które później wygasły; wykluczają ceny oznaczone jako podejrzane i rekordy spoza podaży mieszkaniowej, lecz nie stosują wszystkich filtrów bieżącego widoku. Dlatego wariant bieżący i historyczny mogą mieć różne wartości. Strony /nowe-oferty pokazują węższe okno ostatnich 48 godzin od pierwszego wykrycia; przy braku wyników mogą pokazać osobno oznaczoną listę z 7 dni.",
+      "price_sample": {
+        "scope": "price_analysis_band",
+        "min_price": 500,
+        "max_price": 15000
+      },
+      "offer_types": "All public rental housing types, including rooms and studios.",
+      "deduplication": "Recognized duplicates are excluded; undetected duplicates may remain."
+    }
+  },
+  "overview": {
+    "total_offers": 50879,
+    "avg_price": 3572,
+    "median_price": 3200,
+    "min_price": 500,
+    "max_price": 15000,
+    "avg_price_per_m2": 84,
+    "avg_area": 48
+  },
+  "districts": [
+    {
+      "name": "Wilanów",
+      "offer_count": 1129,
+      "avg_price": 5301,
+      "min_price": 870,
+      "max_price": 15000
+    },
+    {
+      "name": "Śródmieście",
+      "offer_count": 5063,
+      "avg_price": 4508,
+      "min_price": 700,
+      "max_price": 15000
+    },
+    {
+      "name": "Wola",
+      "offer_count": 5719,
+      "avg_price": 4217,
+      "min_price": 576,
+      "max_price": 15000
+    },
+    {
+      "name": "Mokotów",
+      "offer_count": 7189,
+      "avg_price": 4122,
+      "min_price": 690,
+      "max_price": 15000
+    },
+    {
+      "name": "Żoliborz",
+      "offer_count": 1372,
+      "avg_price": 3736,
+      "min_price": 800,
+      "max_price": 15000
+    },
+    {
+      "name": "Wesoła",
+      "offer_count": 252,
+      "avg_price": 3525,
+      "min_price": 990,
+      "max_price": 13000
+    },
+    {
+      "name": "Włochy",
+      "offer_count": 1460,
+      "avg_price": 3509,
+      "min_price": 850,
+      "max_price": 15000
+    },
+    {
+      "name": "Ursynów",
+      "offer_count": 2417,
+      "avg_price": 3473,
+      "min_price": 800,
+      "max_price": 15000
+    },
+    {
+      "name": "Ochota",
+      "offer_count": 2131,
+      "avg_price": 3462,
+      "min_price": 595,
+      "max_price": 15000
+    },
+    {
+      "name": "Praga-Południe",
+      "offer_count": 3877,
+      "avg_price": 3374,
+      "min_price": 765,
+      "max_price": 15000
+    },
+    {
+      "name": "Praga-Północ",
+      "offer_count": 1530,
+      "avg_price": 3374,
+      "min_price": 850,
+      "max_price": 14000
+    },
+    {
+      "name": "Wawer",
+      "offer_count": 494,
+      "avg_price": 3325,
+      "min_price": 900,
+      "max_price": 10000
+    },
+    {
+      "name": "Bemowo",
+      "offer_count": 2047,
+      "avg_price": 3258,
+      "min_price": 500,
+      "max_price": 11000
+    },
+    {
+      "name": "Ursus",
+      "offer_count": 1344,
+      "avg_price": 3228,
+      "min_price": 850,
+      "max_price": 15000
+    },
+    {
+      "name": "Bielany",
+      "offer_count": 2236,
+      "avg_price": 3081,
+      "min_price": 700,
+      "max_price": 14000
+    },
+    {
+      "name": "Targówek",
+      "offer_count": 1645,
+      "avg_price": 2998,
+      "min_price": 800,
+      "max_price": 10500
+    },
+    {
+      "name": "Białołęka",
+      "offer_count": 1981,
+      "avg_price": 2993,
+      "min_price": 800,
+      "max_price": 12000
+    },
+    {
+      "name": "Rembertów",
+      "offer_count": 228,
+      "avg_price": 2890,
+      "min_price": 900,
+      "max_price": 10000
+    }
+  ],
+  "by_rooms": [
+    {
+      "rooms": 1,
+      "offer_count": 10270,
+      "avg_price": 2634,
+      "median_price": 2600,
+      "avg_area": 30,
+      "price_per_m2": 94
+    },
+    {
+      "rooms": 2,
+      "offer_count": 23045,
+      "avg_price": 3501,
+      "median_price": 3300,
+      "avg_area": 44,
+      "price_per_m2": 82
+    },
+    {
+      "rooms": 3,
+      "offer_count": 11518,
+      "avg_price": 4518,
+      "median_price": 4200,
+      "avg_area": 63,
+      "price_per_m2": 78
+    },
+    {
+      "rooms": 4,
+      "offer_count": 2790,
+      "avg_price": 5460,
+      "median_price": 5000,
+      "avg_area": 86,
+      "price_per_m2": 83
+    },
+    {
+      "rooms": 5,
+      "offer_count": 888,
+      "avg_price": 3357,
+      "median_price": 1399,
+      "avg_area": 84,
+      "price_per_m2": 93
+    }
+  ],
+  "sources": [
+    {
+      "source": "olx",
+      "offer_count": 18463,
+      "pct": 36.3
+    },
+    {
+      "source": "otodom",
+      "offer_count": 15266,
+      "pct": 30.0
+    },
+    {
+      "source": "nieruchomosci-online",
+      "offer_count": 6645,
+      "pct": 13.1
+    },
+    {
+      "source": "gratka",
+      "offer_count": 4558,
+      "pct": 9.0
+    },
+    {
+      "source": "morizon",
+      "offer_count": 2892,
+      "pct": 5.7
+    },
+    {
+      "source": "adresowo",
+      "offer_count": 2412,
+      "pct": 4.7
+    },
+    {
+      "source": "domiporta",
+      "offer_count": 643,
+      "pct": 1.3
+    }
+  ],
+  "price_distribution": [
+    {
+      "price": 500,
+      "count": 551
+    },
+    {
+      "price": 1000,
+      "count": 3867
+    },
+    {
+      "price": 1500,
+      "count": 2993
+    },
+    {
+      "price": 2000,
+      "count": 4153
+    },
+    {
+      "price": 2500,
+      "count": 8874
+    },
+    {
+      "price": 3000,
+      "count": 8986
+    },
+    {
+      "price": 3500,
+      "count": 7527
+    },
+    {
+      "price": 4000,
+      "count": 3741
+    },
+    {
+      "price": 4500,
+      "count": 2918
+    },
+    {
+      "price": 5000,
+      "count": 1541
+    },
+    {
+      "price": 5500,
+      "count": 1321
+    },
+    {
+      "price": 6000,
+      "count": 829
+    },
+    {
+      "price": 6500,
+      "count": 753
+    },
+    {
+      "price": 7000,
+      "count": 401
+    },
+    {
+      "price": 7500,
+      "count": 394
+    },
+    {
+      "price": 8000,
+      "count": 285
+    },
+    {
+      "price": 8500,
+      "count": 262
+    },
+    {
+      "price": 9000,
+      "count": 188
+    },
+    {
+      "price": 9500,
+      "count": 181
+    },
+    {
+      "price": 10000,
+      "count": 192
+    },
+    {
+      "price": 10500,
+      "count": 80
+    },
+    {
+      "price": 11000,
+      "count": 129
+    },
+    {
+      "price": 11500,
+      "count": 80
+    },
+    {
+      "price": 12000,
+      "count": 168
+    },
+    {
+      "price": 12500,
+      "count": 106
+    },
+    {
+      "price": 13000,
+      "count": 68
+    },
+    {
+      "price": 13500,
+      "count": 61
+    },
+    {
+      "price": 14000,
+      "count": 87
+    },
+    {
+      "price": 14500,
+      "count": 40
+    },
+    {
+      "price": 15000,
+      "count": 103
+    }
+  ],
+  "insights": [],
+  "generated_month": "2026-10"
+}

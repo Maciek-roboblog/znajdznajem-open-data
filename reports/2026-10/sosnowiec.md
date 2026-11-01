@@ -1,0 +1,70 @@
+# Rynek wynajmu: Sosnowiec — raport październik 2026
+
+> **Open data z monitorowanych źródeł najmu** · ZnajdzNajem · MIT license · wolno cytować
+
+## Headlines (tweetable)
+
+- **1 055** aktywnych ofert wynajmu — Sosnowiec, październik 2026
+- Mediana: **1 600 zł/mies.** · cena za m²: **44 zł**
+- Najwięcej ofert w widełkach **1 500-1 999 zł**
+- Najtańsza dzielnica: **—** · najdroższa: **—**
+- W Sosnowcu kawalerki to 30% aktywnych ofert — 5,6 pp. więcej niż średnia kraju (24%).
+
+## Szczegółowe statystyki
+
+| Wskaźnik | Wartość |
+|---|---|
+| Aktywne oferty | 1 055 |
+| Mediana ceny miesięcznej | 1 600 zł |
+| Średnia cena miesięczna | 1 683 zł |
+| Średnia cena za m² | 44 zł |
+| Średni metraż | 42 m² |
+| Najczęstsze widełki cenowe | 1 500-1 999 zł |
+| Najtańsza dzielnica | — |
+| Najdroższa dzielnica | — |
+| Największe źródło ofert | olx |
+
+## Według liczby pokoi
+
+| Pokoje | Oferty | Mediana | Średni metraż | zł/m² |
+|---|---|---|---|---|
+| 1 | 301 | 1 450 zł | 30 m² | 50 |
+| 2 | 507 | 1 700 zł | 42 m² | 44 |
+| 3 | 182 | 1 850 zł | 61 m² | 37 |
+| 4 | 28 | 1 200 zł | 64 m² | 37 |
+| 5 | 2 | 1 075 zł | 46 m² | 33 |
+
+## Źródła ofert
+
+| Portal | Oferty | Udział |
+|---|---|---|
+| olx | 720 | 68.2% |
+| otodom | 171 | 16.2% |
+| gratka | 99 | 9.4% |
+| morizon | 44 | 4.2% |
+| domiporta | 21 | 2.0% |
+
+## Metodologia
+
+Snapshot próby ofert najmu z monitorowanych źródeł. Rozpoznane duplikaty są wykluczane; niewykryte powtórzenia mogą pozostać. Ceny to ceny ofertowe (asking), nie transakcyjne.
+Wersja definicji: 2026-09-18.1. SHA256: `c46587440ba7c7e77b1c83327cf5dff01cb613d98c8e6e226d4d13f8d80301d2`. Treść definicji jest zapisana w JSON tego raportu.
+Bieżące zasady (nie zastępują definicji archiwum): <https://znajdznajem.pl/api/v1/stats/definitions> · [methodology.md](../../methodology.md)
+
+## Dane źródłowe
+
+- **JSON**: [`reports/2026-10/sosnowiec.json`](./sosnowiec.json) — pełny snapshot (dzielnice, pokoje, źródła, rozkład cen)
+- **Tygodniowe CSV**: [`data/weekly/`](../../data/weekly/)
+- **Live dashboard**: https://znajdznajem.pl/sosnowiec/raport
+- **Darmowy alert o nowych ofertach**: https://znajdznajem.pl/sosnowiec/nowe-oferty
+
+## Kontakt prasowy
+
+admin@znajdznajem.pl · [PRESS.md](../../PRESS.md)
+
+## Licencja
+
+MIT — wolno cytować, forkować, remixować. Preferowana atrybucja: ZnajdzNajem open data (<https://github.com/Maciek-roboblog/znajdznajem-open-data>)
+
+---
+
+*Wygenerowano automatycznie ze snapshotu `/stats/report/archive?city=sosnowiec&month=2026-10` przez `scripts/publish.py`.*
