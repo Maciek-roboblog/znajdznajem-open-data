@@ -1,0 +1,430 @@
+{
+  "report": {
+    "city_slug": "bydgoszcz",
+    "generated_at": "2026-11-09T05:40:26.014232+01:00",
+    "observation_mode": "snapshot",
+    "data_as_of_basis": "latest_source_change",
+    "data_as_of": "2026-11-09T04:54:15.367841+01:00",
+    "price_sample": {
+      "scope": "price_analysis_band",
+      "min_price": 500,
+      "max_price": 15000
+    },
+    "definition": {
+      "status": "known",
+      "version": "2026-09-18.1",
+      "sha256": "c46587440ba7c7e77b1c83327cf5dff01cb613d98c8e6e226d4d13f8d80301d2",
+      "content": {
+        "active_offer": "Aktywna oferta to ogłoszenie najmu, które nadal spełnia warunki widoczności publicznej: ma flagę is_active=True, nie ma daty dezaktywacji (deactivated_at IS NULL), dotyczy najmu, ma co najmniej jedno zdjęcie i wiarygodną cenę miesięczną. Odrzucamy duplikaty, sprzedaż, podejrzane ceny, oszustwa, błędne przypisanie do miasta oraz rekordy spoza podaży: ogłoszenia popytowe, lokale niemieszkalne (biura, garaże), hostele, kwatery pracownicze i prywatne akademiki. Bieżący licznik aktywnych ofert, mediany cen i widoki aktualnej podaży korzystają z pełnego filtra. Historyczne szeregi napływu i archiwum zachowują także później wygasłe ogłoszenia; wykluczają ceny oznaczone jako podejrzane i rozpoznane lokale niemieszkalne, ale nie stosują wstecz wszystkich dzisiejszych kryteriów widoczności. Gdy źródło przestaje pokazywać ogłoszenie, właściciel je zamyka albo kolejny skan potwierdza brak oferty, wpis jest dezaktywowany i przestaje wpływać na statystyki aktywnego rynku. Aktywność nie jest jednak gwarancją, że właściciel odpowie, że cena nie zmieni się po kontakcie albo że portal nie usunie ogłoszenia chwilę później. To definicja liczenia danych, a nie obietnica dostępności konkretnego lokalu. Oferta wygasła może pozostać widoczna historycznie, ale nie zwiększa już aktywnej podaży.",
+        "report_statistics": "Raport cen jest odczytem próby aktywnych publicznych ofert najmu w chwili generowania, po wykluczeniu rozpoznanych duplikatów i z zakresem czynszu wskazanym w raporcie (obecnie 500–15 000 zł). Nie jest losową próbą całego rynku. Mediana miasta dotyczy cen jego ofert. Krajowa średnia median miejskich to suma median miast pomnożonych przez liczbę ofert miasta, podzielona przez sumę tych liczebności; nie jest medianą wszystkich ofert. Krajowa cena za m² to nieważona średnia miejskich średnich: każde uwzględnione miasto ma taką samą wagę. W mieście liczymy średnią z ilorazów czynszu i dodatniej powierzchni; oferty bez powierzchni nie wchodzą do tego wskaźnika, ale mogą wchodzić do liczebności i mediany. Wskaźniki miast publikujemy od 10 ofert. Miesiąc archiwum jest etykietą zapisanego odczytu, nie pełnym okresem obserwacji ani średnią miesięczną. Data generowania oznacza zapis próby, a najnowsza zmiana źródłowa nie potwierdza świeżości wszystkich ofert.",
+        "active_source": "Liczba źródeł oznacza liczbę źródeł ogłoszeniowych, które są włączone w produkcyjnym monitoringu i mogą zasilać publiczne dane Znajdź Najem. Liczymy portale i nazwane kanały źródłowe, a nie zadania techniczne, subdomenę, miasto ani typ zapytania. OLX to jedno źródło, Otodom to jedno źródło, Gratka, Morizon, KRN, Adresowo i Nieruchomości-Online liczą się osobno, a Facebook Groups i Facebook Marketplace liczymy jako dwa kanały tej samej platformy. Taka definicja zapobiega zawyżaniu trust-bara przez równoległe zadania, retry albo osobne kolejki dla tego samego portalu. Portal może być wliczony do zestawu źródeł nawet wtedy, gdy w danym mieście chwilowo nie zwrócił nowych ofert; odrębne raporty operacyjne pokazują ostatni scrape, błędy i liczbę pobranych ogłoszeń. Dla użytkownika ta liczba mówi, ile niezależnych miejsc rynku monitorujemy, a nie ile ogłoszeń pochodzi z każdego z nich. Nazwy źródeł są normalizowane, żeby ten sam portal nie występował pod kilkoma technicznymi etykietami.",
+        "new_last_7_days": "Nowa oferta w ostatnich 7 dniach to ogłoszenie, którego pierwsze pojawienie się w naszym systemie mieści się w rolującym oknie siedmiu dób liczonym od momentu generowania statystyki. Technicznie używamy daty pierwszego skanu (first_seen_at), a nie daty deklarowanej przez portal. Etykiety „Nowa oferta 7d” oraz „+X w ostatnich 7 dniach” odnoszą się do tego okna; populację bieżącą lub historyczną wskazuje dany widok. Jeśli ogłoszenie było widziane wcześniej, a potem zostało wznowione albo zmieniło cenę, nie staje się automatycznie nową ofertą; traktujemy je jako aktualizację istniejącego wpisu, o ile deduplikacja rozpozna ten sam lokal. Bieżący licznik świeżej podaży obejmuje wyłącznie oferty nadal przechodzące pełny filtr publiczny. Wykresy historycznego napływu i prędkości zachowują również oferty, które później wygasły; wykluczają ceny oznaczone jako podejrzane i rekordy spoza podaży mieszkaniowej, lecz nie stosują wszystkich filtrów bieżącego widoku. Dlatego wariant bieżący i historyczny mogą mieć różne wartości. Strony /nowe-oferty pokazują węższe okno ostatnich 48 godzin od pierwszego wykrycia; przy braku wyników mogą pokazać osobno oznaczoną listę z 7 dni.",
+        "price_sample": {
+          "scope": "price_analysis_band",
+          "min_price": 500,
+          "max_price": 15000
+        },
+        "offer_types": "All public rental housing types, including rooms and studios.",
+        "deduplication": "Recognized duplicates are excluded; undetected duplicates may remain."
+      }
+    },
+    "overview": {
+      "total_offers": 4084,
+      "avg_price": 2004,
+      "median_price": 2000,
+      "min_price": 500,
+      "max_price": 9900,
+      "avg_price_per_m2": 54,
+      "avg_area": 43
+    },
+    "districts": [
+      {
+        "name": "Okole",
+        "offer_count": 124,
+        "avg_price": 2403,
+        "min_price": 900,
+        "max_price": 7000
+      },
+      {
+        "name": "Bielawy",
+        "offer_count": 134,
+        "avg_price": 2375,
+        "min_price": 720,
+        "max_price": 8000
+      },
+      {
+        "name": "Górzyskowo",
+        "offer_count": 126,
+        "avg_price": 2346,
+        "min_price": 900,
+        "max_price": 6600
+      },
+      {
+        "name": "Skrzetusko",
+        "offer_count": 39,
+        "avg_price": 2298,
+        "min_price": 700,
+        "max_price": 8000
+      },
+      {
+        "name": "Czyżkówko",
+        "offer_count": 65,
+        "avg_price": 2289,
+        "min_price": 750,
+        "max_price": 3650
+      },
+      {
+        "name": "Śródmieście",
+        "offer_count": 336,
+        "avg_price": 2248,
+        "min_price": 620,
+        "max_price": 8900
+      },
+      {
+        "name": "Glinki",
+        "offer_count": 29,
+        "avg_price": 2221,
+        "min_price": 900,
+        "max_price": 3200
+      },
+      {
+        "name": "Bartodzieje",
+        "offer_count": 298,
+        "avg_price": 2214,
+        "min_price": 600,
+        "max_price": 9900
+      },
+      {
+        "name": "Stare Miasto",
+        "offer_count": 82,
+        "avg_price": 2200,
+        "min_price": 700,
+        "max_price": 5000
+      },
+      {
+        "name": "Nowy Fordon",
+        "offer_count": 88,
+        "avg_price": 2161,
+        "min_price": 900,
+        "max_price": 3400
+      },
+      {
+        "name": "Jachcice",
+        "offer_count": 10,
+        "avg_price": 2138,
+        "min_price": 900,
+        "max_price": 3990
+      },
+      {
+        "name": "Leśne",
+        "offer_count": 220,
+        "avg_price": 2110,
+        "min_price": 500,
+        "max_price": 4500
+      },
+      {
+        "name": "Wzgórze Wolności",
+        "offer_count": 54,
+        "avg_price": 2096,
+        "min_price": 850,
+        "max_price": 4900
+      },
+      {
+        "name": "Szwederowo",
+        "offer_count": 184,
+        "avg_price": 2063,
+        "min_price": 740,
+        "max_price": 3800
+      },
+      {
+        "name": "Stary Fordon",
+        "offer_count": 40,
+        "avg_price": 2049,
+        "min_price": 900,
+        "max_price": 3000
+      },
+      {
+        "name": "Wyżyny",
+        "offer_count": 113,
+        "avg_price": 2037,
+        "min_price": 1000,
+        "max_price": 3100
+      },
+      {
+        "name": "Brdyujście",
+        "offer_count": 12,
+        "avg_price": 2025,
+        "min_price": 1200,
+        "max_price": 3000
+      },
+      {
+        "name": "Bocianowo",
+        "offer_count": 123,
+        "avg_price": 2018,
+        "min_price": 672,
+        "max_price": 4000
+      },
+      {
+        "name": "Kapuściska",
+        "offer_count": 107,
+        "avg_price": 1990,
+        "min_price": 800,
+        "max_price": 4500
+      },
+      {
+        "name": "Wilczak",
+        "offer_count": 19,
+        "avg_price": 1954,
+        "min_price": 790,
+        "max_price": 3500
+      },
+      {
+        "name": "Miedzyń",
+        "offer_count": 12,
+        "avg_price": 1953,
+        "min_price": 1050,
+        "max_price": 4900
+      },
+      {
+        "name": "Osowa Góra",
+        "offer_count": 22,
+        "avg_price": 1910,
+        "min_price": 1000,
+        "max_price": 2800
+      },
+      {
+        "name": "Błonie",
+        "offer_count": 115,
+        "avg_price": 1879,
+        "min_price": 700,
+        "max_price": 4500
+      }
+    ],
+    "by_rooms": [
+      {
+        "rooms": 1,
+        "offer_count": 983,
+        "avg_price": 1640,
+        "median_price": 1600,
+        "avg_area": 29,
+        "price_per_m2": 61
+      },
+      {
+        "rooms": 2,
+        "offer_count": 1914,
+        "avg_price": 2114,
+        "median_price": 2100,
+        "avg_area": 42,
+        "price_per_m2": 53
+      },
+      {
+        "rooms": 3,
+        "offer_count": 781,
+        "avg_price": 2388,
+        "median_price": 2500,
+        "avg_area": 59,
+        "price_per_m2": 47
+      },
+      {
+        "rooms": 4,
+        "offer_count": 167,
+        "avg_price": 2424,
+        "median_price": 1280,
+        "avg_area": 77,
+        "price_per_m2": 47
+      },
+      {
+        "rooms": 5,
+        "offer_count": 21,
+        "avg_price": 1910,
+        "median_price": 990,
+        "avg_area": 100,
+        "price_per_m2": 39
+      }
+    ],
+    "sources": [
+      {
+        "source": "olx",
+        "offer_count": 2219,
+        "pct": 54.3
+      },
+      {
+        "source": "otodom",
+        "offer_count": 999,
+        "pct": 24.5
+      },
+      {
+        "source": "morizon",
+        "offer_count": 308,
+        "pct": 7.5
+      },
+      {
+        "source": "domiporta",
+        "offer_count": 292,
+        "pct": 7.1
+      },
+      {
+        "source": "gratka",
+        "offer_count": 266,
+        "pct": 6.5
+      }
+    ],
+    "price_distribution": [
+      {
+        "price": 500,
+        "count": 403
+      },
+      {
+        "price": 1000,
+        "count": 524
+      },
+      {
+        "price": 1500,
+        "count": 1102
+      },
+      {
+        "price": 2000,
+        "count": 1120
+      },
+      {
+        "price": 2500,
+        "count": 584
+      },
+      {
+        "price": 3000,
+        "count": 161
+      },
+      {
+        "price": 3500,
+        "count": 88
+      },
+      {
+        "price": 4000,
+        "count": 32
+      },
+      {
+        "price": 4500,
+        "count": 30
+      },
+      {
+        "price": 5000,
+        "count": 12
+      },
+      {
+        "price": 5500,
+        "count": 2
+      },
+      {
+        "price": 6000,
+        "count": 6
+      },
+      {
+        "price": 6500,
+        "count": 5
+      },
+      {
+        "price": 7000,
+        "count": 5
+      },
+      {
+        "price": 7500,
+        "count": 4
+      },
+      {
+        "price": 8000,
+        "count": 4
+      },
+      {
+        "price": 8500,
+        "count": 1
+      },
+      {
+        "price": 9500,
+        "count": 1
+      }
+    ],
+    "insights": [
+      {
+        "type": "freshness_signal",
+        "text": "146 nowych ofert w Bydgoszczy w ostatnich 7 dniach — 21% więcej niż średnia 4-tygodniowa.",
+        "magnitude": 20.910973084886127,
+        "evidence": {
+          "last_7d_new": 146,
+          "trailing_28d_new": 483,
+          "weekly_avg_28d": 120.8,
+          "delta_pct": 20.91
+        }
+      }
+    ]
+  },
+  "dynamics": {
+    "daily_new_offers": [
+      {
+        "date": "2026-11-03",
+        "day_name": "Wt",
+        "new_offers": 45
+      },
+      {
+        "date": "2026-11-04",
+        "day_name": "Sr",
+        "new_offers": 48
+      },
+      {
+        "date": "2026-11-05",
+        "day_name": "Cz",
+        "new_offers": 55
+      },
+      {
+        "date": "2026-11-06",
+        "day_name": "Pt",
+        "new_offers": 17
+      },
+      {
+        "date": "2026-11-07",
+        "day_name": "So",
+        "new_offers": 31
+      },
+      {
+        "date": "2026-11-08",
+        "day_name": "Nd",
+        "new_offers": 6
+      },
+      {
+        "date": "2026-11-09",
+        "day_name": "Pn",
+        "new_offers": 5
+      }
+    ],
+    "total_offers": 9136,
+    "active_offers": 4089,
+    "inactive_offers": 1939,
+    "active_rate_pct": 79,
+    "source_activity_7d": [
+      {
+        "source": "otodom",
+        "count": 76,
+        "daily_avg": 10.9
+      },
+      {
+        "source": "olx",
+        "count": 90,
+        "daily_avg": 12.9
+      },
+      {
+        "source": "gratka",
+        "count": 50,
+        "daily_avg": 7.1
+      },
+      {
+        "source": "morizon",
+        "count": 50,
+        "daily_avg": 7.1
+      },
+      {
+        "source": "domiporta",
+        "count": 26,
+        "daily_avg": 3.7
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "kielce",
-    "generated_at": "2026-11-02T05:13:14.581774+01:00",
+    "generated_at": "2026-11-09T05:11:32.652639+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-02T05:11:13.671202+01:00",
+    "data_as_of": "2026-11-09T04:48:59.483965+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,9 +29,9 @@
       }
     },
     "overview": {
-      "total_offers": 2359,
-      "avg_price": 1737,
-      "median_price": 1650,
+      "total_offers": 2436,
+      "avg_price": 1740,
+      "median_price": 1700,
       "min_price": 500,
       "max_price": 9000,
       "avg_price_per_m2": 47,
@@ -41,24 +41,24 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 635,
-        "avg_price": 1547,
+        "offer_count": 664,
+        "avg_price": 1544,
         "median_price": 1500,
         "avg_area": 30,
         "price_per_m2": 54
       },
       {
         "rooms": 2,
-        "offer_count": 1132,
-        "avg_price": 1847,
+        "offer_count": 1167,
+        "avg_price": 1851,
         "median_price": 1800,
         "avg_area": 43,
         "price_per_m2": 45
       },
       {
         "rooms": 3,
-        "offer_count": 400,
-        "avg_price": 1924,
+        "offer_count": 412,
+        "avg_price": 1935,
         "median_price": 2000,
         "avg_area": 59,
         "price_per_m2": 39
@@ -66,7 +66,7 @@
       {
         "rooms": 4,
         "offer_count": 70,
-        "avg_price": 1643,
+        "avg_price": 1640,
         "median_price": 1075,
         "avg_area": 73,
         "price_per_m2": 37
@@ -83,62 +83,62 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1656,
-        "pct": 70.2
+        "offer_count": 1712,
+        "pct": 70.3
       },
       {
         "source": "otodom",
-        "offer_count": 259,
+        "offer_count": 268,
         "pct": 11.0
       },
       {
         "source": "gratka",
-        "offer_count": 167,
-        "pct": 7.1
+        "offer_count": 176,
+        "pct": 7.2
       },
       {
         "source": "domiporta",
-        "offer_count": 162,
-        "pct": 6.9
+        "offer_count": 163,
+        "pct": 6.7
       },
       {
         "source": "morizon",
-        "offer_count": 115,
-        "pct": 4.9
+        "offer_count": 117,
+        "pct": 4.8
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 269
+        "count": 273
       },
       {
         "price": 1000,
-        "count": 534
+        "count": 547
       },
       {
         "price": 1500,
-        "count": 783
+        "count": 812
       },
       {
         "price": 2000,
-        "count": 452
+        "count": 468
       },
       {
         "price": 2500,
-        "count": 242
+        "count": 256
       },
       {
         "price": 3000,
-        "count": 47
+        "count": 48
       },
       {
         "price": 3500,
-        "count": 14
+        "count": 15
       },
       {
         "price": 4000,
-        "count": 3
+        "count": 2
       },
       {
         "price": 4500,
@@ -164,13 +164,13 @@
     "insights": [
       {
         "type": "freshness_signal",
-        "text": "52 nowych ofert w Kielcach w ostatnich 7 dniach — 21% mniej niż średnia 4-tygodniowa.",
-        "magnitude": 20.610687022900763,
+        "text": "81 nowych ofert w Kielcach w ostatnich 7 dniach — 24% więcej niż średnia 4-tygodniowa.",
+        "magnitude": 23.66412213740458,
         "evidence": {
-          "last_7d_new": 52,
+          "last_7d_new": 81,
           "trailing_28d_new": 262,
           "weekly_avg_28d": 65.5,
-          "delta_pct": -20.61
+          "delta_pct": 23.66
         }
       }
     ]
@@ -178,70 +178,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-10-27",
+        "date": "2026-11-03",
         "day_name": "Wt",
+        "new_offers": 23
+      },
+      {
+        "date": "2026-11-04",
+        "day_name": "Sr",
+        "new_offers": 15
+      },
+      {
+        "date": "2026-11-05",
+        "day_name": "Cz",
+        "new_offers": 18
+      },
+      {
+        "date": "2026-11-06",
+        "day_name": "Pt",
         "new_offers": 6
       },
       {
-        "date": "2026-10-28",
-        "day_name": "Sr",
-        "new_offers": 13
+        "date": "2026-11-07",
+        "day_name": "So",
+        "new_offers": 17
       },
       {
-        "date": "2026-10-29",
-        "day_name": "Cz",
+        "date": "2026-11-08",
+        "day_name": "Nd",
         "new_offers": 14
       },
       {
-        "date": "2026-10-30",
-        "day_name": "Pt",
-        "new_offers": 9
-      },
-      {
-        "date": "2026-10-31",
-        "day_name": "So",
-        "new_offers": 7
-      },
-      {
-        "date": "2026-11-01",
-        "day_name": "Nd",
-        "new_offers": 11
-      },
-      {
-        "date": "2026-11-02",
+        "date": "2026-11-09",
         "day_name": "Pn",
-        "new_offers": 3
+        "new_offers": 0
       }
     ],
-    "total_offers": 4491,
-    "active_offers": 2363,
-    "inactive_offers": 882,
-    "active_rate_pct": 80,
+    "total_offers": 4615,
+    "active_offers": 2440,
+    "inactive_offers": 879,
+    "active_rate_pct": 81,
     "source_activity_7d": [
       {
         "source": "olx",
-        "count": 47,
-        "daily_avg": 6.7
+        "count": 67,
+        "daily_avg": 9.6
       },
       {
         "source": "otodom",
-        "count": 22,
-        "daily_avg": 3.1
+        "count": 24,
+        "daily_avg": 3.4
       },
       {
         "source": "gratka",
-        "count": 9,
-        "daily_avg": 1.3
+        "count": 14,
+        "daily_avg": 2.0
       },
       {
         "source": "morizon",
-        "count": 9,
-        "daily_avg": 1.3
+        "count": 14,
+        "daily_avg": 2.0
       },
       {
         "source": "domiporta",
-        "count": 1,
-        "daily_avg": 0.1
+        "count": 8,
+        "daily_avg": 1.1
       }
     ]
   }

@@ -7,6 +7,32 @@ All data MIT licensed — free to cite. See PRESS.md for attribution guidelines.
 
 ---
 
+## 2026-W46 — 2026-11-09
+
+Weekly snapshot, 21 cities → `data/weekly/2026-W46/`
+
+- **Białystok**: 3 676 aktywne · mediana 1 800 zł · 48 zł/m²
+- **Bydgoszcz**: 4 084 aktywne · mediana 2 000 zł · 54 zł/m²
+- **Częstochowa**: 1 639 aktywne · mediana 1 500 zł · 42 zł/m²
+- **Gdańsk**: 12 052 aktywne · mediana 2 650 zł · 71 zł/m²
+- **Gdynia**: 3 474 aktywne · mediana 2 400 zł · 64 zł/m²
+- **Gliwice**: 1 909 aktywne · mediana 1 900 zł · 51 zł/m²
+- **Katowice**: 6 409 aktywne · mediana 1 900 zł · 54 zł/m²
+- **Kielce**: 2 436 aktywne · mediana 1 700 zł · 47 zł/m²
+- **Kraków**: 29 468 aktywne · mediana 2 600 zł · 69 zł/m²
+- **Łódź**: 9 386 aktywne · mediana 1 900 zł · 54 zł/m²
+- **Lublin**: 7 166 aktywne · mediana 1 900 zł · 57 zł/m²
+- **Olsztyn**: 2 651 aktywne · mediana 2 000 zł · 56 zł/m²
+- **Opole**: 2 175 aktywne · mediana 2 000 zł · 53 zł/m²
+- **Oświęcim**: 667 aktywne · mediana 1 600 zł · 43 zł/m²
+- **Poznań**: 14 596 aktywne · mediana 2 200 zł · 61 zł/m²
+- **Rzeszów**: 5 022 aktywne · mediana 2 000 zł · 52 zł/m²
+- **Sosnowiec**: 1 114 aktywne · mediana 1 600 zł · 44 zł/m²
+- **Szczecin**: 5 297 aktywne · mediana 2 300 zł · 61 zł/m²
+- **Toruń**: 2 654 aktywne · mediana 1 750 zł · 50 zł/m²
+- **Warszawa**: 53 472 aktywne · mediana 3 200 zł · 84 zł/m²
+- **Wrocław**: 23 616 aktywne · mediana 2 600 zł · 68 zł/m²
+
 ## 2026-W45 — 2026-11-02
 
 Weekly snapshot, 21 cities → `data/weekly/2026-W45/`
