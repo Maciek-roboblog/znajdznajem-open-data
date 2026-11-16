@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "poznan",
-    "generated_at": "2026-11-09T06:01:14.405878+01:00",
+    "generated_at": "2026-11-16T05:10:26.046290+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T05:54:40.923695+01:00",
+    "data_as_of": "2026-11-16T05:10:23.427075+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 14596,
-      "avg_price": 2191,
+      "total_offers": 14983,
+      "avg_price": 2194,
       "median_price": 2200,
       "min_price": 500,
       "max_price": 13440,
@@ -40,71 +40,71 @@
     "districts": [
       {
         "name": "Nowe Miasto",
-        "offer_count": 1137,
-        "avg_price": 2474,
+        "offer_count": 1163,
+        "avg_price": 2470,
+        "min_price": 500,
+        "max_price": 9900
+      },
+      {
+        "name": "Jeżyce",
+        "offer_count": 1895,
+        "avg_price": 2436,
         "min_price": 500,
         "max_price": 9900
       },
       {
         "name": "Stare Miasto",
-        "offer_count": 2260,
-        "avg_price": 2432,
+        "offer_count": 2329,
+        "avg_price": 2433,
         "min_price": 500,
         "max_price": 11000
       },
       {
-        "name": "Jeżyce",
-        "offer_count": 1845,
-        "avg_price": 2431,
-        "min_price": 500,
-        "max_price": 9900
-      },
-      {
         "name": "Grunwald",
-        "offer_count": 1868,
-        "avg_price": 2426,
+        "offer_count": 1937,
+        "avg_price": 2427,
         "min_price": 500,
         "max_price": 9000
       },
       {
         "name": "Wilda",
-        "offer_count": 968,
-        "avg_price": 2348,
+        "offer_count": 989,
+        "avg_price": 2342,
         "min_price": 500,
         "max_price": 10000
       },
       {
         "name": "Naramowice",
-        "offer_count": 313,
-        "avg_price": 2295,
+        "offer_count": 319,
+        "avg_price": 2296,
         "min_price": 750,
         "max_price": 4500
       },
       {
         "name": "Łazarz",
-        "offer_count": 460,
-        "avg_price": 2263,
+        "offer_count": 477,
+        "avg_price": 2259,
         "min_price": 780,
         "max_price": 9000
       },
       {
         "name": "Rataje",
-        "offer_count": 637,
-        "avg_price": 2236,
+        "offer_count": 652,
+        "avg_price": 2233,
         "min_price": 600,
         "max_price": 5400
       },
       {
         "name": "Piątkowo",
-        "offer_count": 481,
-        "avg_price": 2137,
+        "offer_count": 492,
+        "avg_price": 2133,
         "min_price": 523,
         "max_price": 5000
       },
       {
         "name": "Winogrady",
-        "offer_count": 524,
-        "avg_price": 2068,
+        "offer_count": 537,
+        "avg_price": 2075,
         "min_price": 500,
         "max_price": 10000
       }
@@ -112,7 +112,7 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 4010,
+        "offer_count": 4100,
         "avg_price": 1881,
         "median_price": 1900,
         "avg_area": 29,
@@ -120,102 +120,102 @@
       },
       {
         "rooms": 2,
-        "offer_count": 5927,
-        "avg_price": 2439,
+        "offer_count": 6132,
+        "avg_price": 2442,
         "median_price": 2500,
         "avg_area": 44,
         "price_per_m2": 58
       },
       {
         "rooms": 3,
-        "offer_count": 2814,
-        "avg_price": 2528,
+        "offer_count": 2882,
+        "avg_price": 2532,
         "median_price": 2600,
         "avg_area": 56,
         "price_per_m2": 54
       },
       {
         "rooms": 4,
-        "offer_count": 683,
-        "avg_price": 2235,
+        "offer_count": 691,
+        "avg_price": 2231,
         "median_price": 1250,
         "avg_area": 62,
         "price_per_m2": 54
       },
       {
         "rooms": 5,
-        "offer_count": 134,
-        "avg_price": 1915,
+        "offer_count": 135,
+        "avg_price": 1934,
         "median_price": 975,
-        "avg_area": 56,
-        "price_per_m2": 66
+        "avg_area": 57,
+        "price_per_m2": 65
       }
     ],
     "sources": [
       {
         "source": "olx",
-        "offer_count": 6769,
-        "pct": 46.4
+        "offer_count": 6942,
+        "pct": 46.3
       },
       {
         "source": "otodom",
-        "offer_count": 3752,
-        "pct": 25.7
+        "offer_count": 3889,
+        "pct": 26.0
       },
       {
         "source": "nieruchomosci-online",
-        "offer_count": 1676,
-        "pct": 11.5
+        "offer_count": 1715,
+        "pct": 11.4
       },
       {
         "source": "gratka",
-        "offer_count": 972,
-        "pct": 6.7
+        "offer_count": 994,
+        "pct": 6.6
       },
       {
         "source": "morizon",
-        "offer_count": 742,
-        "pct": 5.1
+        "offer_count": 745,
+        "pct": 5.0
       },
       {
         "source": "adresowo",
-        "offer_count": 404,
-        "pct": 2.8
+        "offer_count": 410,
+        "pct": 2.7
       },
       {
         "source": "domiporta",
-        "offer_count": 281,
+        "offer_count": 288,
         "pct": 1.9
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 1475
+        "count": 1487
       },
       {
         "price": 1000,
-        "count": 1721
+        "count": 1749
       },
       {
         "price": 1500,
-        "count": 2574
+        "count": 2636
       },
       {
         "price": 2000,
-        "count": 3522
+        "count": 3638
       },
       {
         "price": 2500,
-        "count": 3079
+        "count": 3192
       },
       {
         "price": 3000,
-        "count": 1153
+        "count": 1192
       },
       {
         "price": 3500,
-        "count": 577
+        "count": 593
       },
       {
         "price": 4000,
@@ -227,11 +227,11 @@
       },
       {
         "price": 5000,
-        "count": 56
+        "count": 55
       },
       {
         "price": 5500,
-        "count": 37
+        "count": 38
       },
       {
         "price": 6000,
@@ -243,7 +243,7 @@
       },
       {
         "price": 7000,
-        "count": 8
+        "count": 9
       },
       {
         "price": 7500,
@@ -281,14 +281,14 @@
     "insights": [
       {
         "type": "room_mix_anomaly",
-        "text": "W Poznaniu kawalerki to 30% aktywnych ofert — 5,7 pp. więcej niż średnia kraju (24%).",
-        "magnitude": 5.7492701696445145,
+        "text": "W Poznaniu kawalerki to 29% aktywnych ofert — 5,7 pp. więcej niż średnia kraju (24%).",
+        "magnitude": 5.685178110761871,
         "evidence": {
-          "city_studio_pct": 29.55,
-          "national_studio_pct": 23.81,
-          "delta_pp": 5.75,
-          "city_studio_count": 4010,
-          "city_total": 13568
+          "city_studio_pct": 29.41,
+          "national_studio_pct": 23.73,
+          "delta_pp": 5.69,
+          "city_studio_count": 4100,
+          "city_total": 13940
         }
       }
     ]
@@ -296,80 +296,80 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 147
+        "new_offers": 87
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 96
+        "new_offers": 81
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 153
+        "new_offers": 121
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "day_name": "Pt",
-        "new_offers": 110
+        "new_offers": 138
       },
       {
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "day_name": "So",
-        "new_offers": 50
+        "new_offers": 64
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-11-15",
         "day_name": "Nd",
-        "new_offers": 68
+        "new_offers": 58
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "day_name": "Pn",
-        "new_offers": 8
+        "new_offers": 15
       }
     ],
-    "total_offers": 39734,
-    "active_offers": 14619,
-    "inactive_offers": 13900,
-    "active_rate_pct": 65,
+    "total_offers": 40454,
+    "active_offers": 15007,
+    "inactive_offers": 13901,
+    "active_rate_pct": 66,
     "source_activity_7d": [
       {
         "source": "adresowo",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 11,
+        "daily_avg": 1.6
       },
       {
         "source": "olx",
-        "count": 287,
-        "daily_avg": 41.0
+        "count": 229,
+        "daily_avg": 32.7
       },
       {
         "source": "gratka",
-        "count": 84,
-        "daily_avg": 12.0
+        "count": 68,
+        "daily_avg": 9.7
       },
       {
         "source": "morizon",
-        "count": 84,
-        "daily_avg": 12.0
-      },
-      {
-        "source": "nieruchomosci-online",
-        "count": 82,
-        "daily_avg": 11.7
+        "count": 67,
+        "daily_avg": 9.6
       },
       {
         "source": "domiporta",
-        "count": 26,
-        "daily_avg": 3.7
+        "count": 31,
+        "daily_avg": 4.4
+      },
+      {
+        "source": "nieruchomosci-online",
+        "count": 80,
+        "daily_avg": 11.4
       },
       {
         "source": "otodom",
-        "count": 240,
-        "daily_avg": 34.3
+        "count": 245,
+        "daily_avg": 35.0
       }
     ]
   }

@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "torun",
-    "generated_at": "2026-11-09T05:11:21.616720+01:00",
+    "generated_at": "2026-11-16T05:11:59.120452+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T04:39:07.354383+01:00",
+    "data_as_of": "2026-11-16T04:09:58.636108+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2654,
-      "avg_price": 1752,
+      "total_offers": 2711,
+      "avg_price": 1754,
       "median_price": 1750,
       "min_price": 500,
       "max_price": 8900,
@@ -47,29 +47,29 @@
       },
       {
         "name": "Jakubskie Przedmieście",
-        "offer_count": 90,
-        "avg_price": 2217,
+        "offer_count": 92,
+        "avg_price": 2207,
         "min_price": 1100,
         "max_price": 4200
       },
       {
         "name": "Wrzosy",
-        "offer_count": 87,
-        "avg_price": 2185,
+        "offer_count": 91,
+        "avg_price": 2180,
         "min_price": 930,
         "max_price": 3300
       },
       {
         "name": "Stare Miasto",
-        "offer_count": 143,
-        "avg_price": 2169,
+        "offer_count": 145,
+        "avg_price": 2167,
         "min_price": 600,
         "max_price": 8900
       },
       {
         "name": "Stawki",
         "offer_count": 44,
-        "avg_price": 2080,
+        "avg_price": 2073,
         "min_price": 700,
         "max_price": 3200
       },
@@ -83,112 +83,112 @@
       {
         "name": "Rubinkowo",
         "offer_count": 61,
-        "avg_price": 1973,
+        "avg_price": 1970,
         "min_price": 1100,
         "max_price": 7500
       },
       {
+        "name": "Na Skarpie",
+        "offer_count": 42,
+        "avg_price": 1938,
+        "min_price": 1000,
+        "max_price": 7500
+      },
+      {
         "name": "Podgórz",
-        "offer_count": 27,
-        "avg_price": 1903,
+        "offer_count": 28,
+        "avg_price": 1894,
         "min_price": 1200,
         "max_price": 2700
       },
       {
         "name": "Mokre",
-        "offer_count": 121,
-        "avg_price": 1857,
+        "offer_count": 122,
+        "avg_price": 1854,
         "min_price": 600,
         "max_price": 3500
       },
       {
         "name": "Chełmińskie Przedmieście",
-        "offer_count": 99,
-        "avg_price": 1850,
+        "offer_count": 104,
+        "avg_price": 1853,
         "min_price": 600,
         "max_price": 3300
       },
       {
         "name": "Bydgoskie Przedmieście",
-        "offer_count": 218,
-        "avg_price": 1818,
+        "offer_count": 223,
+        "avg_price": 1809,
         "min_price": 500,
         "max_price": 4000
       },
       {
-        "name": "Na Skarpie",
-        "offer_count": 39,
-        "avg_price": 1816,
-        "min_price": 1000,
-        "max_price": 3000
-      },
-      {
         "name": "Bielany",
-        "offer_count": 55,
-        "avg_price": 1735,
+        "offer_count": 57,
+        "avg_price": 1750,
         "min_price": 560,
         "max_price": 3600
       },
       {
         "name": "Koniuchy",
-        "offer_count": 86,
-        "avg_price": 1735,
+        "offer_count": 88,
+        "avg_price": 1731,
         "min_price": 550,
-        "max_price": 3200
+        "max_price": 2600
       }
     ],
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 460,
-        "avg_price": 1617,
+        "offer_count": 473,
+        "avg_price": 1615,
         "median_price": 1600,
         "avg_area": 29,
         "price_per_m2": 60
       },
       {
         "rooms": 2,
-        "offer_count": 1287,
-        "avg_price": 1887,
+        "offer_count": 1321,
+        "avg_price": 1886,
         "median_price": 1900,
         "avg_area": 42,
         "price_per_m2": 48
       },
       {
         "rooms": 3,
-        "offer_count": 614,
-        "avg_price": 1823,
+        "offer_count": 619,
+        "avg_price": 1829,
         "median_price": 1800,
         "avg_area": 54,
         "price_per_m2": 44
       },
       {
         "rooms": 4,
-        "offer_count": 88,
-        "avg_price": 1793,
+        "offer_count": 91,
+        "avg_price": 1832,
         "median_price": 1100,
         "avg_area": 67,
-        "price_per_m2": 46
+        "price_per_m2": 47
       },
       {
         "rooms": 5,
-        "offer_count": 8,
-        "avg_price": 1950,
+        "offer_count": 7,
+        "avg_price": 1771,
         "median_price": 1000,
-        "avg_area": 67,
-        "price_per_m2": 61
+        "avg_area": 52,
+        "price_per_m2": 72
       }
     ],
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1858,
-        "pct": 70.0
+        "offer_count": 1896,
+        "pct": 69.9
       },
       {
         "source": "otodom",
-        "offer_count": 592,
-        "pct": 22.3
+        "offer_count": 610,
+        "pct": 22.5
       },
       {
         "source": "gratka",
@@ -198,34 +198,34 @@
       {
         "source": "morizon",
         "offer_count": 66,
-        "pct": 2.5
+        "pct": 2.4
       },
       {
         "source": "domiporta",
-        "offer_count": 60,
+        "offer_count": 61,
         "pct": 2.3
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 414
+        "count": 418
       },
       {
         "price": 1000,
-        "count": 457
+        "count": 468
       },
       {
         "price": 1500,
-        "count": 817
+        "count": 840
       },
       {
         "price": 2000,
-        "count": 598
+        "count": 610
       },
       {
         "price": 2500,
-        "count": 244
+        "count": 250
       },
       {
         "price": 3000,
@@ -265,7 +265,7 @@
       },
       {
         "price": 7500,
-        "count": 2
+        "count": 3
       },
       {
         "price": 8000,
@@ -276,88 +276,75 @@
         "count": 1
       }
     ],
-    "insights": [
-      {
-        "type": "room_mix_anomaly",
-        "text": "W Toruniu kawalerki to 19% aktywnych ofert — 5,1 pp. mniej niż średnia kraju (24%).",
-        "magnitude": 5.08494763394193,
-        "evidence": {
-          "city_studio_pct": 18.72,
-          "national_studio_pct": 23.81,
-          "delta_pp": -5.08,
-          "city_studio_count": 460,
-          "city_total": 2457
-        }
-      }
-    ]
+    "insights": []
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 44
+        "new_offers": 8
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 9
+        "new_offers": 7
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 21
-      },
-      {
-        "date": "2026-11-06",
-        "day_name": "Pt",
-        "new_offers": 10
-      },
-      {
-        "date": "2026-11-07",
-        "day_name": "So",
-        "new_offers": 12
-      },
-      {
-        "date": "2026-11-08",
-        "day_name": "Nd",
         "new_offers": 19
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-13",
+        "day_name": "Pt",
+        "new_offers": 17
+      },
+      {
+        "date": "2026-11-14",
+        "day_name": "So",
+        "new_offers": 10
+      },
+      {
+        "date": "2026-11-15",
+        "day_name": "Nd",
+        "new_offers": 10
+      },
+      {
+        "date": "2026-11-16",
         "day_name": "Pn",
-        "new_offers": 0
+        "new_offers": 4
       }
     ],
-    "total_offers": 5162,
-    "active_offers": 2666,
-    "inactive_offers": 1355,
+    "total_offers": 5250,
+    "active_offers": 2723,
+    "inactive_offers": 1351,
     "active_rate_pct": 74,
     "source_activity_7d": [
       {
         "source": "otodom",
-        "count": 27,
-        "daily_avg": 3.9
+        "count": 22,
+        "daily_avg": 3.1
       },
       {
         "source": "olx",
-        "count": 85,
-        "daily_avg": 12.1
+        "count": 60,
+        "daily_avg": 8.6
       },
       {
         "source": "gratka",
-        "count": 4,
-        "daily_avg": 0.6
+        "count": 2,
+        "daily_avg": 0.3
       },
       {
         "source": "morizon",
-        "count": 3,
-        "daily_avg": 0.4
+        "count": 2,
+        "daily_avg": 0.3
       },
       {
         "source": "domiporta",
-        "count": 5,
-        "daily_avg": 0.7
+        "count": 2,
+        "daily_avg": 0.3
       }
     ]
   }

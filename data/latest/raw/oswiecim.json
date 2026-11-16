@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "oswiecim",
-    "generated_at": "2026-11-09T05:13:13.274810+01:00",
+    "generated_at": "2026-11-16T05:14:27.999567+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T05:10:04.190217+01:00",
+    "data_as_of": "2026-11-16T05:03:04.643779+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,9 +29,9 @@
       }
     },
     "overview": {
-      "total_offers": 667,
-      "avg_price": 1724,
-      "median_price": 1600,
+      "total_offers": 677,
+      "avg_price": 1727,
+      "median_price": 1650,
       "min_price": 500,
       "max_price": 4999,
       "avg_price_per_m2": 43,
@@ -42,33 +42,33 @@
       {
         "rooms": 1,
         "offer_count": 171,
-        "avg_price": 1443,
+        "avg_price": 1438,
         "median_price": 1400,
         "avg_area": 31,
         "price_per_m2": 49
       },
       {
         "rooms": 2,
-        "offer_count": 318,
-        "avg_price": 1749,
+        "offer_count": 327,
+        "avg_price": 1753,
         "median_price": 1700,
         "avg_area": 43,
         "price_per_m2": 42
       },
       {
         "rooms": 3,
-        "offer_count": 125,
-        "avg_price": 2176,
-        "median_price": 2100,
+        "offer_count": 126,
+        "avg_price": 2174,
+        "median_price": 2125,
         "avg_area": 59,
         "price_per_m2": 38
       },
       {
         "rooms": 4,
-        "offer_count": 11,
-        "avg_price": 2195,
+        "offer_count": 12,
+        "avg_price": 2221,
         "median_price": 2000,
-        "avg_area": 77,
+        "avg_area": 78,
         "price_per_m2": 30
       },
       {
@@ -83,23 +83,23 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 427,
-        "pct": 64.0
+        "offer_count": 434,
+        "pct": 64.1
       },
       {
         "source": "adresowo",
-        "offer_count": 88,
-        "pct": 13.2
+        "offer_count": 89,
+        "pct": 13.1
       },
       {
         "source": "nieruchomosci-online",
-        "offer_count": 82,
+        "offer_count": 83,
         "pct": 12.3
       },
       {
         "source": "otodom",
-        "offer_count": 25,
-        "pct": 3.7
+        "offer_count": 26,
+        "pct": 3.8
       },
       {
         "source": "domiporta",
@@ -120,7 +120,7 @@
     "price_distribution": [
       {
         "price": 500,
-        "count": 47
+        "count": 48
       },
       {
         "price": 1000,
@@ -128,15 +128,15 @@
       },
       {
         "price": 1500,
-        "count": 241
+        "count": 246
       },
       {
         "price": 2000,
-        "count": 124
+        "count": 126
       },
       {
         "price": 2500,
-        "count": 47
+        "count": 49
       },
       {
         "price": 3000,
@@ -160,65 +160,65 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 13
+        "new_offers": 6
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 13
+        "new_offers": 3
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 2
+        "new_offers": 10
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "day_name": "Pt",
-        "new_offers": 13
+        "new_offers": 9
       },
       {
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "day_name": "So",
-        "new_offers": 5
+        "new_offers": 4
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-11-15",
         "day_name": "Nd",
-        "new_offers": 7
+        "new_offers": 3
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "day_name": "Pn",
-        "new_offers": 2
+        "new_offers": 3
       }
     ],
-    "total_offers": 1972,
-    "active_offers": 669,
-    "inactive_offers": 848,
-    "active_rate_pct": 57,
+    "total_offers": 2010,
+    "active_offers": 679,
+    "inactive_offers": 845,
+    "active_rate_pct": 58,
     "source_activity_7d": [
       {
         "source": "adresowo",
-        "count": 4,
-        "daily_avg": 0.6
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
         "source": "nieruchomosci-online",
-        "count": 4,
-        "daily_avg": 0.6
+        "count": 2,
+        "daily_avg": 0.3
       },
       {
         "source": "olx",
-        "count": 43,
-        "daily_avg": 6.1
+        "count": 40,
+        "daily_avg": 5.7
       },
       {
         "source": "otodom",
-        "count": 10,
-        "daily_avg": 1.4
+        "count": 2,
+        "daily_avg": 0.3
       }
     ]
   }

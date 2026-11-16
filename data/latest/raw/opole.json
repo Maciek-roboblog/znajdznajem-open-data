@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "opole",
-    "generated_at": "2026-11-09T06:01:08.224873+01:00",
+    "generated_at": "2026-11-16T06:00:38.933248+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T05:39:15.076068+01:00",
+    "data_as_of": "2026-11-16T05:52:23.382810+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2175,
-      "avg_price": 1995,
+      "total_offers": 2232,
+      "avg_price": 1996,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 8000,
@@ -41,15 +41,15 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 457,
-        "avg_price": 1836,
+        "offer_count": 470,
+        "avg_price": 1832,
         "median_price": 1850,
         "avg_area": 30,
         "price_per_m2": 66
       },
       {
         "rooms": 2,
-        "offer_count": 1017,
+        "offer_count": 1044,
         "avg_price": 2108,
         "median_price": 2100,
         "avg_area": 44,
@@ -57,17 +57,17 @@
       },
       {
         "rooms": 3,
-        "offer_count": 437,
-        "avg_price": 2236,
+        "offer_count": 447,
+        "avg_price": 2241,
         "median_price": 2300,
-        "avg_area": 60,
-        "price_per_m2": 44
+        "avg_area": 59,
+        "price_per_m2": 45
       },
       {
         "rooms": 4,
-        "offer_count": 80,
-        "avg_price": 2025,
-        "median_price": 1350,
+        "offer_count": 84,
+        "avg_price": 2043,
+        "median_price": 1375,
         "avg_area": 73,
         "price_per_m2": 45
       },
@@ -83,22 +83,22 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1701,
+        "offer_count": 1746,
         "pct": 78.2
       },
       {
         "source": "otodom",
-        "offer_count": 253,
+        "offer_count": 260,
         "pct": 11.6
       },
       {
         "source": "domiporta",
-        "offer_count": 116,
+        "offer_count": 119,
         "pct": 5.3
       },
       {
         "source": "gratka",
-        "offer_count": 59,
+        "offer_count": 61,
         "pct": 2.7
       },
       {
@@ -110,31 +110,31 @@
     "price_distribution": [
       {
         "price": 500,
-        "count": 148
+        "count": 150
       },
       {
         "price": 1000,
-        "count": 394
+        "count": 404
       },
       {
         "price": 1500,
-        "count": 517
+        "count": 532
       },
       {
         "price": 2000,
-        "count": 566
+        "count": 582
       },
       {
         "price": 2500,
-        "count": 367
+        "count": 373
       },
       {
         "price": 3000,
-        "count": 103
+        "count": 107
       },
       {
         "price": 3500,
-        "count": 51
+        "count": 54
       },
       {
         "price": 4000,
@@ -142,7 +142,7 @@
       },
       {
         "price": 4500,
-        "count": 9
+        "count": 10
       },
       {
         "price": 5000,
@@ -174,70 +174,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 22
+        "new_offers": 16
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 25
+        "new_offers": 17
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 10
+        "new_offers": 18
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "day_name": "Pt",
-        "new_offers": 23
+        "new_offers": 6
       },
       {
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "day_name": "So",
         "new_offers": 12
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-11-15",
         "day_name": "Nd",
-        "new_offers": 18
+        "new_offers": 14
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "day_name": "Pn",
-        "new_offers": 1
+        "new_offers": 5
       }
     ],
-    "total_offers": 4166,
-    "active_offers": 2177,
-    "inactive_offers": 902,
-    "active_rate_pct": 78,
+    "total_offers": 4269,
+    "active_offers": 2234,
+    "inactive_offers": 899,
+    "active_rate_pct": 79,
     "source_activity_7d": [
       {
-        "source": "otodom",
-        "count": 17,
-        "daily_avg": 2.4
-      },
-      {
-        "source": "olx",
-        "count": 99,
-        "daily_avg": 14.1
+        "source": "domiporta",
+        "count": 4,
+        "daily_avg": 0.6
       },
       {
         "source": "gratka",
-        "count": 7,
-        "daily_avg": 1.0
+        "count": 3,
+        "daily_avg": 0.4
       },
       {
         "source": "morizon",
-        "count": 2,
-        "daily_avg": 0.3
+        "count": 3,
+        "daily_avg": 0.4
       },
       {
-        "source": "domiporta",
-        "count": 5,
-        "daily_avg": 0.7
+        "source": "olx",
+        "count": 86,
+        "daily_avg": 12.3
+      },
+      {
+        "source": "otodom",
+        "count": 9,
+        "daily_avg": 1.3
       }
     ]
   }

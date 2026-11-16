@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "bydgoszcz",
-    "generated_at": "2026-11-09T05:40:26.014232+01:00",
+    "generated_at": "2026-11-16T05:11:23.277967+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T04:54:15.367841+01:00",
+    "data_as_of": "2026-11-16T04:35:40.394701+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 4084,
-      "avg_price": 2004,
+      "total_offers": 4175,
+      "avg_price": 2002,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 9900,
@@ -39,32 +39,32 @@
     },
     "districts": [
       {
+        "name": "Skrzetusko",
+        "offer_count": 38,
+        "avg_price": 2455,
+        "min_price": 700,
+        "max_price": 8000
+      },
+      {
         "name": "Okole",
-        "offer_count": 124,
-        "avg_price": 2403,
+        "offer_count": 125,
+        "avg_price": 2400,
         "min_price": 900,
         "max_price": 7000
       },
       {
         "name": "Bielawy",
-        "offer_count": 134,
+        "offer_count": 136,
         "avg_price": 2375,
         "min_price": 720,
         "max_price": 8000
       },
       {
         "name": "Górzyskowo",
-        "offer_count": 126,
-        "avg_price": 2346,
+        "offer_count": 129,
+        "avg_price": 2352,
         "min_price": 900,
         "max_price": 6600
-      },
-      {
-        "name": "Skrzetusko",
-        "offer_count": 39,
-        "avg_price": 2298,
-        "min_price": 700,
-        "max_price": 8000
       },
       {
         "name": "Czyżkówko",
@@ -75,50 +75,50 @@
       },
       {
         "name": "Śródmieście",
-        "offer_count": 336,
-        "avg_price": 2248,
+        "offer_count": 341,
+        "avg_price": 2233,
         "min_price": 620,
         "max_price": 8900
       },
       {
-        "name": "Glinki",
-        "offer_count": 29,
-        "avg_price": 2221,
-        "min_price": 900,
-        "max_price": 3200
-      },
-      {
         "name": "Bartodzieje",
-        "offer_count": 298,
+        "offer_count": 303,
         "avg_price": 2214,
         "min_price": 600,
         "max_price": 9900
       },
       {
         "name": "Stare Miasto",
-        "offer_count": 82,
-        "avg_price": 2200,
+        "offer_count": 84,
+        "avg_price": 2205,
         "min_price": 700,
-        "max_price": 5000
+        "max_price": 6000
+      },
+      {
+        "name": "Glinki",
+        "offer_count": 31,
+        "avg_price": 2184,
+        "min_price": 900,
+        "max_price": 3200
       },
       {
         "name": "Nowy Fordon",
-        "offer_count": 88,
-        "avg_price": 2161,
+        "offer_count": 90,
+        "avg_price": 2150,
         "min_price": 900,
         "max_price": 3400
       },
       {
         "name": "Jachcice",
         "offer_count": 10,
-        "avg_price": 2138,
+        "avg_price": 2128,
         "min_price": 900,
         "max_price": 3990
       },
       {
         "name": "Leśne",
-        "offer_count": 220,
-        "avg_price": 2110,
+        "offer_count": 221,
+        "avg_price": 2112,
         "min_price": 500,
         "max_price": 4500
       },
@@ -131,52 +131,45 @@
       },
       {
         "name": "Szwederowo",
-        "offer_count": 184,
-        "avg_price": 2063,
+        "offer_count": 189,
+        "avg_price": 2051,
         "min_price": 740,
         "max_price": 3800
       },
       {
+        "name": "Brdyujście",
+        "offer_count": 12,
+        "avg_price": 2045,
+        "min_price": 1200,
+        "max_price": 3000
+      },
+      {
         "name": "Stary Fordon",
-        "offer_count": 40,
-        "avg_price": 2049,
+        "offer_count": 39,
+        "avg_price": 2040,
         "min_price": 900,
         "max_price": 3000
       },
       {
         "name": "Wyżyny",
-        "offer_count": 113,
-        "avg_price": 2037,
+        "offer_count": 115,
+        "avg_price": 2030,
         "min_price": 1000,
         "max_price": 3100
       },
       {
-        "name": "Brdyujście",
-        "offer_count": 12,
-        "avg_price": 2025,
-        "min_price": 1200,
-        "max_price": 3000
-      },
-      {
         "name": "Bocianowo",
-        "offer_count": 123,
-        "avg_price": 2018,
+        "offer_count": 126,
+        "avg_price": 2025,
         "min_price": 672,
         "max_price": 4000
       },
       {
         "name": "Kapuściska",
-        "offer_count": 107,
-        "avg_price": 1990,
+        "offer_count": 110,
+        "avg_price": 1995,
         "min_price": 800,
         "max_price": 4500
-      },
-      {
-        "name": "Wilczak",
-        "offer_count": 19,
-        "avg_price": 1954,
-        "min_price": 790,
-        "max_price": 3500
       },
       {
         "name": "Miedzyń",
@@ -186,16 +179,23 @@
         "max_price": 4900
       },
       {
+        "name": "Wilczak",
+        "offer_count": 20,
+        "avg_price": 1932,
+        "min_price": 790,
+        "max_price": 3500
+      },
+      {
         "name": "Osowa Góra",
-        "offer_count": 22,
-        "avg_price": 1910,
+        "offer_count": 23,
+        "avg_price": 1901,
         "min_price": 1000,
         "max_price": 2800
       },
       {
         "name": "Błonie",
-        "offer_count": 115,
-        "avg_price": 1879,
+        "offer_count": 119,
+        "avg_price": 1878,
         "min_price": 700,
         "max_price": 4500
       }
@@ -203,40 +203,40 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 983,
-        "avg_price": 1640,
+        "offer_count": 1019,
+        "avg_price": 1639,
         "median_price": 1600,
         "avg_area": 29,
         "price_per_m2": 61
       },
       {
         "rooms": 2,
-        "offer_count": 1914,
-        "avg_price": 2114,
+        "offer_count": 1949,
+        "avg_price": 2115,
         "median_price": 2100,
         "avg_area": 42,
         "price_per_m2": 53
       },
       {
         "rooms": 3,
-        "offer_count": 781,
-        "avg_price": 2388,
+        "offer_count": 796,
+        "avg_price": 2386,
         "median_price": 2500,
         "avg_area": 59,
         "price_per_m2": 47
       },
       {
         "rooms": 4,
-        "offer_count": 167,
-        "avg_price": 2424,
-        "median_price": 1280,
-        "avg_area": 77,
+        "offer_count": 166,
+        "avg_price": 2425,
+        "median_price": 1290,
+        "avg_area": 78,
         "price_per_m2": 47
       },
       {
         "rooms": 5,
-        "offer_count": 21,
-        "avg_price": 1910,
+        "offer_count": 22,
+        "avg_price": 1857,
         "median_price": 990,
         "avg_area": 100,
         "price_per_m2": 39
@@ -245,70 +245,70 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 2219,
+        "offer_count": 2267,
         "pct": 54.3
       },
       {
         "source": "otodom",
-        "offer_count": 999,
+        "offer_count": 1021,
         "pct": 24.5
       },
       {
         "source": "morizon",
-        "offer_count": 308,
-        "pct": 7.5
+        "offer_count": 310,
+        "pct": 7.4
       },
       {
         "source": "domiporta",
-        "offer_count": 292,
-        "pct": 7.1
+        "offer_count": 299,
+        "pct": 7.2
       },
       {
         "source": "gratka",
-        "offer_count": 266,
-        "pct": 6.5
+        "offer_count": 278,
+        "pct": 6.7
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 403
+        "count": 411
       },
       {
         "price": 1000,
-        "count": 524
+        "count": 543
       },
       {
         "price": 1500,
-        "count": 1102
+        "count": 1125
       },
       {
         "price": 2000,
-        "count": 1120
+        "count": 1150
       },
       {
         "price": 2500,
-        "count": 584
+        "count": 591
       },
       {
         "price": 3000,
-        "count": 161
+        "count": 162
       },
       {
         "price": 3500,
-        "count": 88
+        "count": 89
       },
       {
         "price": 4000,
-        "count": 32
+        "count": 33
       },
       {
         "price": 4500,
-        "count": 30
+        "count": 31
       },
       {
         "price": 5000,
-        "count": 12
+        "count": 10
       },
       {
         "price": 5500,
@@ -316,7 +316,7 @@
       },
       {
         "price": 6000,
-        "count": 6
+        "count": 7
       },
       {
         "price": 6500,
@@ -324,7 +324,7 @@
       },
       {
         "price": 7000,
-        "count": 5
+        "count": 6
       },
       {
         "price": 7500,
@@ -343,87 +343,75 @@
         "count": 1
       }
     ],
-    "insights": [
-      {
-        "type": "freshness_signal",
-        "text": "146 nowych ofert w Bydgoszczy w ostatnich 7 dniach — 21% więcej niż średnia 4-tygodniowa.",
-        "magnitude": 20.910973084886127,
-        "evidence": {
-          "last_7d_new": 146,
-          "trailing_28d_new": 483,
-          "weekly_avg_28d": 120.8,
-          "delta_pct": 20.91
-        }
-      }
-    ]
+    "insights": []
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 45
+        "new_offers": 42
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 48
+        "new_offers": 26
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 55
+        "new_offers": 22
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "day_name": "Pt",
-        "new_offers": 17
+        "new_offers": 46
       },
       {
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "day_name": "So",
-        "new_offers": 31
+        "new_offers": 13
       },
       {
-        "date": "2026-11-08",
+        "date": "2026-11-15",
         "day_name": "Nd",
-        "new_offers": 6
+        "new_offers": 9
       },
       {
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "day_name": "Pn",
-        "new_offers": 5
+        "new_offers": 0
       }
     ],
-    "total_offers": 9136,
-    "active_offers": 4089,
-    "inactive_offers": 1939,
+    "total_offers": 9317,
+    "active_offers": 4180,
+    "inactive_offers": 1950,
     "active_rate_pct": 79,
     "source_activity_7d": [
       {
         "source": "otodom",
-        "count": 76,
-        "daily_avg": 10.9
+        "count": 48,
+        "daily_avg": 6.9
       },
       {
         "source": "olx",
-        "count": 90,
-        "daily_avg": 12.9
+        "count": 72,
+        "daily_avg": 10.3
       },
       {
         "source": "gratka",
-        "count": 50,
-        "daily_avg": 7.1
+        "count": 25,
+        "daily_avg": 3.6
       },
       {
         "source": "morizon",
-        "count": 50,
-        "daily_avg": 7.1
+        "count": 25,
+        "daily_avg": 3.6
       },
       {
         "source": "domiporta",
-        "count": 26,
-        "daily_avg": 3.7
+        "count": 17,
+        "daily_avg": 2.4
       }
     ]
   }

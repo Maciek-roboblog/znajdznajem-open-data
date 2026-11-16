@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "sosnowiec",
-    "generated_at": "2026-11-09T06:01:26.484264+01:00",
+    "generated_at": "2026-11-16T05:13:20.351375+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-09T06:01:20.822789+01:00",
+    "data_as_of": "2026-11-16T04:02:15.822330+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 1114,
-      "avg_price": 1681,
+      "total_offers": 1154,
+      "avg_price": 1675,
       "median_price": 1600,
       "min_price": 500,
       "max_price": 12000,
@@ -41,41 +41,41 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 318,
-        "avg_price": 1439,
+        "offer_count": 333,
+        "avg_price": 1432,
         "median_price": 1450,
         "avg_area": 30,
         "price_per_m2": 50
       },
       {
         "rooms": 2,
-        "offer_count": 542,
-        "avg_price": 1783,
+        "offer_count": 558,
+        "avg_price": 1770,
         "median_price": 1700,
         "avg_area": 42,
         "price_per_m2": 44
       },
       {
         "rooms": 3,
-        "offer_count": 188,
-        "avg_price": 1960,
-        "median_price": 1850,
+        "offer_count": 197,
+        "avg_price": 1971,
+        "median_price": 1900,
         "avg_area": 60,
         "price_per_m2": 37
       },
       {
         "rooms": 4,
         "offer_count": 28,
-        "avg_price": 1593,
+        "avg_price": 1588,
         "median_price": 1200,
         "avg_area": 64,
         "price_per_m2": 37
       },
       {
         "rooms": 5,
-        "offer_count": 2,
-        "avg_price": 1075,
-        "median_price": 1075,
+        "offer_count": 3,
+        "avg_price": 1083,
+        "median_price": 1100,
         "avg_area": 46,
         "price_per_m2": 33
       }
@@ -83,54 +83,54 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 760,
-        "pct": 68.2
+        "offer_count": 789,
+        "pct": 68.4
       },
       {
         "source": "otodom",
-        "offer_count": 185,
-        "pct": 16.6
+        "offer_count": 188,
+        "pct": 16.3
       },
       {
         "source": "gratka",
-        "offer_count": 103,
-        "pct": 9.2
+        "offer_count": 104,
+        "pct": 9.0
       },
       {
         "source": "morizon",
-        "offer_count": 45,
+        "offer_count": 46,
         "pct": 4.0
       },
       {
         "source": "domiporta",
-        "offer_count": 21,
-        "pct": 1.9
+        "offer_count": 27,
+        "pct": 2.3
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 96
+        "count": 97
       },
       {
         "price": 1000,
-        "count": 292
+        "count": 307
       },
       {
         "price": 1500,
-        "count": 438
+        "count": 461
       },
       {
         "price": 2000,
-        "count": 191
+        "count": 192
       },
       {
         "price": 2500,
-        "count": 65
+        "count": 64
       },
       {
         "price": 3000,
-        "count": 20
+        "count": 21
       },
       {
         "price": 3500,
@@ -147,26 +147,15 @@
     ],
     "insights": [
       {
-        "type": "freshness_signal",
-        "text": "51 nowych ofert w Sosnowcu w ostatnich 7 dniach — 22% więcej niż średnia 4-tygodniowa.",
-        "magnitude": 22.15568862275449,
-        "evidence": {
-          "last_7d_new": 51,
-          "trailing_28d_new": 167,
-          "weekly_avg_28d": 41.8,
-          "delta_pct": 22.16
-        }
-      },
-      {
         "type": "room_mix_anomaly",
-        "text": "W Sosnowcu kawalerki to 29% aktywnych ofert — 5,7 pp. więcej niż średnia kraju (24%).",
-        "magnitude": 5.693507620199348,
+        "text": "W Sosnowcu kawalerki to 30% aktywnych ofert — 6,0 pp. więcej niż średnia kraju (24%).",
+        "magnitude": 6.03274701735468,
         "evidence": {
-          "city_studio_pct": 29.5,
-          "national_studio_pct": 23.81,
-          "delta_pp": 5.69,
-          "city_studio_count": 318,
-          "city_total": 1078
+          "city_studio_pct": 29.76,
+          "national_studio_pct": 23.73,
+          "delta_pp": 6.03,
+          "city_studio_count": 333,
+          "city_total": 1119
         }
       }
     ]
@@ -174,70 +163,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-03",
+        "date": "2026-11-10",
         "day_name": "Wt",
-        "new_offers": 18
+        "new_offers": 9
       },
       {
-        "date": "2026-11-04",
+        "date": "2026-11-11",
         "day_name": "Sr",
-        "new_offers": 16
+        "new_offers": 10
       },
       {
-        "date": "2026-11-05",
+        "date": "2026-11-12",
         "day_name": "Cz",
-        "new_offers": 18
+        "new_offers": 29
       },
       {
-        "date": "2026-11-06",
+        "date": "2026-11-13",
         "day_name": "Pt",
-        "new_offers": 5
+        "new_offers": 17
       },
       {
-        "date": "2026-11-07",
+        "date": "2026-11-14",
         "day_name": "So",
+        "new_offers": 6
+      },
+      {
+        "date": "2026-11-15",
+        "day_name": "Nd",
         "new_offers": 7
       },
       {
-        "date": "2026-11-08",
-        "day_name": "Nd",
-        "new_offers": 8
-      },
-      {
-        "date": "2026-11-09",
+        "date": "2026-11-16",
         "day_name": "Pn",
         "new_offers": 3
       }
     ],
-    "total_offers": 2443,
-    "active_offers": 1119,
-    "inactive_offers": 458,
-    "active_rate_pct": 81,
+    "total_offers": 2539,
+    "active_offers": 1159,
+    "inactive_offers": 459,
+    "active_rate_pct": 82,
     "source_activity_7d": [
       {
         "source": "domiporta",
-        "count": 6,
-        "daily_avg": 0.9
+        "count": 9,
+        "daily_avg": 1.3
       },
       {
         "source": "gratka",
-        "count": 12,
-        "daily_avg": 1.7
+        "count": 13,
+        "daily_avg": 1.9
       },
       {
         "source": "morizon",
-        "count": 12,
-        "daily_avg": 1.7
+        "count": 13,
+        "daily_avg": 1.9
       },
       {
         "source": "olx",
-        "count": 45,
-        "daily_avg": 6.4
+        "count": 50,
+        "daily_avg": 7.1
       },
       {
         "source": "otodom",
-        "count": 20,
-        "daily_avg": 2.9
+        "count": 11,
+        "daily_avg": 1.6
       }
     ]
   }
