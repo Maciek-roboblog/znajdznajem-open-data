@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "czestochowa",
-    "generated_at": "2026-11-16T06:00:04.198230+01:00",
+    "generated_at": "2026-11-23T05:12:03.537821+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-16T05:29:53.916713+01:00",
+    "data_as_of": "2026-11-23T05:00:33.412446+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,11 +29,11 @@
       }
     },
     "overview": {
-      "total_offers": 1684,
-      "avg_price": 1733,
-      "median_price": 1500,
+      "total_offers": 1738,
+      "avg_price": 1739,
+      "median_price": 1550,
       "min_price": 500,
-      "max_price": 12900,
+      "max_price": 11900,
       "avg_price_per_m2": 42,
       "avg_area": 45
     },
@@ -41,41 +41,41 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 450,
+        "offer_count": 459,
         "avg_price": 1377,
         "median_price": 1350,
-        "avg_area": 30,
+        "avg_area": 31,
         "price_per_m2": 47
       },
       {
         "rooms": 2,
-        "offer_count": 853,
-        "avg_price": 1742,
+        "offer_count": 883,
+        "avg_price": 1741,
         "median_price": 1650,
         "avg_area": 45,
-        "price_per_m2": 40
+        "price_per_m2": 39
       },
       {
         "rooms": 3,
-        "offer_count": 273,
-        "avg_price": 2292,
+        "offer_count": 285,
+        "avg_price": 2302,
         "median_price": 2200,
         "avg_area": 62,
-        "price_per_m2": 41
+        "price_per_m2": 40
       },
       {
         "rooms": 4,
-        "offer_count": 54,
-        "avg_price": 2254,
-        "median_price": 1850,
+        "offer_count": 57,
+        "avg_price": 2317,
+        "median_price": 2000,
         "avg_area": 85,
         "price_per_m2": 38
       },
       {
         "rooms": 5,
         "offer_count": 12,
-        "avg_price": 1881,
-        "median_price": 1095,
+        "avg_price": 1889,
+        "median_price": 1100,
         "avg_area": 99,
         "price_per_m2": 30
       }
@@ -83,66 +83,66 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1021,
-        "pct": 60.6
+        "offer_count": 1051,
+        "pct": 60.5
       },
       {
         "source": "otodom",
-        "offer_count": 393,
-        "pct": 23.3
+        "offer_count": 412,
+        "pct": 23.7
       },
       {
         "source": "domiporta",
-        "offer_count": 160,
-        "pct": 9.5
+        "offer_count": 162,
+        "pct": 9.3
       },
       {
         "source": "morizon",
         "offer_count": 63,
-        "pct": 3.7
+        "pct": 3.6
       },
       {
         "source": "gratka",
-        "offer_count": 47,
-        "pct": 2.8
+        "offer_count": 50,
+        "pct": 2.9
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 124
+        "count": 126
       },
       {
         "price": 1000,
-        "count": 540
+        "count": 552
       },
       {
         "price": 1500,
-        "count": 534
+        "count": 552
       },
       {
         "price": 2000,
-        "count": 266
+        "count": 277
       },
       {
         "price": 2500,
-        "count": 117
+        "count": 120
       },
       {
         "price": 3000,
-        "count": 50
+        "count": 54
       },
       {
         "price": 3500,
-        "count": 32
+        "count": 34
       },
       {
         "price": 4000,
-        "count": 8
+        "count": 9
       },
       {
         "price": 4500,
-        "count": 9
+        "count": 10
       },
       {
         "price": 5000,
@@ -157,7 +157,7 @@
         "count": 1
       },
       {
-        "price": 12500,
+        "price": 11500,
         "count": 1
       }
     ],
@@ -166,70 +166,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-10",
+        "date": "2026-11-17",
         "day_name": "Wt",
-        "new_offers": 13
+        "new_offers": 22
       },
       {
-        "date": "2026-11-11",
+        "date": "2026-11-18",
         "day_name": "Sr",
+        "new_offers": 22
+      },
+      {
+        "date": "2026-11-19",
+        "day_name": "Cz",
         "new_offers": 6
       },
       {
-        "date": "2026-11-12",
-        "day_name": "Cz",
-        "new_offers": 14
-      },
-      {
-        "date": "2026-11-13",
+        "date": "2026-11-20",
         "day_name": "Pt",
-        "new_offers": 15
+        "new_offers": 17
       },
       {
-        "date": "2026-11-14",
+        "date": "2026-11-21",
         "day_name": "So",
-        "new_offers": 8
+        "new_offers": 9
       },
       {
-        "date": "2026-11-15",
+        "date": "2026-11-22",
         "day_name": "Nd",
-        "new_offers": 7
+        "new_offers": 13
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "day_name": "Pn",
         "new_offers": 1
       }
     ],
-    "total_offers": 3404,
-    "active_offers": 1685,
-    "inactive_offers": 790,
+    "total_offers": 3513,
+    "active_offers": 1739,
+    "inactive_offers": 795,
     "active_rate_pct": 77,
     "source_activity_7d": [
       {
         "source": "domiporta",
-        "count": 7,
-        "daily_avg": 1.0
+        "count": 10,
+        "daily_avg": 1.4
       },
       {
         "source": "gratka",
-        "count": 3,
-        "daily_avg": 0.4
+        "count": 10,
+        "daily_avg": 1.4
       },
       {
         "source": "morizon",
-        "count": 3,
-        "daily_avg": 0.4
+        "count": 10,
+        "daily_avg": 1.4
       },
       {
         "source": "olx",
-        "count": 44,
-        "daily_avg": 6.3
+        "count": 47,
+        "daily_avg": 6.7
       },
       {
         "source": "otodom",
-        "count": 16,
-        "daily_avg": 2.3
+        "count": 33,
+        "daily_avg": 4.7
       }
     ]
   }

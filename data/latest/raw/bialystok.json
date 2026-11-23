@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "bialystok",
-    "generated_at": "2026-11-16T05:11:32.652961+01:00",
+    "generated_at": "2026-11-23T05:11:05.512058+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-16T04:12:09.621442+01:00",
+    "data_as_of": "2026-11-23T04:20:30.615560+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 3779,
-      "avg_price": 1768,
+      "total_offers": 3862,
+      "avg_price": 1769,
       "median_price": 1800,
       "min_price": 500,
       "max_price": 8333,
@@ -40,22 +40,22 @@
     "districts": [
       {
         "name": "Przydworcowe",
-        "offer_count": 148,
-        "avg_price": 2207,
+        "offer_count": 152,
+        "avg_price": 2200,
         "min_price": 800,
         "max_price": 5500
       },
       {
         "name": "Sienkiewicza",
-        "offer_count": 171,
-        "avg_price": 2113,
+        "offer_count": 175,
+        "avg_price": 2117,
         "min_price": 725,
         "max_price": 6900
       },
       {
         "name": "Bojary",
-        "offer_count": 195,
-        "avg_price": 2091,
+        "offer_count": 202,
+        "avg_price": 2079,
         "min_price": 600,
         "max_price": 3500
       },
@@ -68,59 +68,59 @@
       },
       {
         "name": "Białostoczek",
-        "offer_count": 110,
-        "avg_price": 2018,
+        "offer_count": 109,
+        "avg_price": 2019,
         "min_price": 650,
         "max_price": 8333
       },
       {
-        "name": "Skorupy",
-        "offer_count": 53,
-        "avg_price": 2017,
-        "min_price": 900,
-        "max_price": 3700
-      },
-      {
         "name": "Wygoda",
-        "offer_count": 81,
-        "avg_price": 2003,
+        "offer_count": 78,
+        "avg_price": 2009,
         "min_price": 900,
         "max_price": 3500
       },
       {
+        "name": "Skorupy",
+        "offer_count": 56,
+        "avg_price": 1999,
+        "min_price": 900,
+        "max_price": 3700
+      },
+      {
         "name": "Centrum",
-        "offer_count": 550,
-        "avg_price": 1975,
+        "offer_count": 559,
+        "avg_price": 1973,
         "min_price": 600,
         "max_price": 7800
       },
       {
         "name": "Dojlidy",
-        "offer_count": 42,
-        "avg_price": 1953,
+        "offer_count": 44,
+        "avg_price": 1939,
         "min_price": 800,
         "max_price": 3300
       },
       {
-        "name": "Wysoki Stoczek",
-        "offer_count": 92,
-        "avg_price": 1939,
-        "min_price": 1000,
-        "max_price": 3500
-      },
-      {
         "name": "Bacieczki",
-        "offer_count": 54,
-        "avg_price": 1937,
+        "offer_count": 56,
+        "avg_price": 1933,
         "min_price": 750,
         "max_price": 3500
       },
       {
-        "name": "Nowe Miasto",
-        "offer_count": 293,
-        "avg_price": 1921,
-        "min_price": 600,
-        "max_price": 4800
+        "name": "Wysoki Stoczek",
+        "offer_count": 97,
+        "avg_price": 1927,
+        "min_price": 1000,
+        "max_price": 3500
+      },
+      {
+        "name": "Leśna Dolina",
+        "offer_count": 55,
+        "avg_price": 1917,
+        "min_price": 750,
+        "max_price": 3100
       },
       {
         "name": "Mickiewicza",
@@ -130,72 +130,72 @@
         "max_price": 4700
       },
       {
-        "name": "Leśna Dolina",
-        "offer_count": 53,
-        "avg_price": 1916,
-        "min_price": 750,
-        "max_price": 3100
+        "name": "Nowe Miasto",
+        "offer_count": 304,
+        "avg_price": 1914,
+        "min_price": 600,
+        "max_price": 4800
       },
       {
         "name": "Kawaleryjskie",
-        "offer_count": 77,
-        "avg_price": 1889,
+        "offer_count": 80,
+        "avg_price": 1906,
         "min_price": 700,
         "max_price": 3600
       },
       {
         "name": "Starosielce",
-        "offer_count": 17,
-        "avg_price": 1888,
+        "offer_count": 18,
+        "avg_price": 1883,
         "min_price": 800,
         "max_price": 3700
       },
       {
         "name": "Piaski",
-        "offer_count": 209,
-        "avg_price": 1844,
+        "offer_count": 213,
+        "avg_price": 1849,
         "min_price": 500,
         "max_price": 6500
       },
       {
+        "name": "Piasta",
+        "offer_count": 184,
+        "avg_price": 1836,
+        "min_price": 500,
+        "max_price": 3900
+      },
+      {
         "name": "Antoniuk",
-        "offer_count": 212,
-        "avg_price": 1818,
+        "offer_count": 217,
+        "avg_price": 1813,
         "min_price": 700,
         "max_price": 3200
       },
       {
-        "name": "Piasta",
-        "offer_count": 176,
-        "avg_price": 1816,
-        "min_price": 500,
-        "max_price": 3000
-      },
-      {
         "name": "Młodych",
-        "offer_count": 48,
-        "avg_price": 1803,
+        "offer_count": 49,
+        "avg_price": 1799,
         "min_price": 950,
         "max_price": 2900
       },
       {
         "name": "Zielone Wzgórza",
-        "offer_count": 39,
-        "avg_price": 1782,
+        "offer_count": 41,
+        "avg_price": 1770,
         "min_price": 700,
         "max_price": 2500
       },
       {
         "name": "Słoneczny Stok",
-        "offer_count": 43,
-        "avg_price": 1718,
+        "offer_count": 44,
+        "avg_price": 1729,
         "min_price": 950,
         "max_price": 2700
       },
       {
         "name": "Dziesięciny",
-        "offer_count": 58,
-        "avg_price": 1706,
+        "offer_count": 60,
+        "avg_price": 1712,
         "min_price": 550,
         "max_price": 2800
       }
@@ -203,7 +203,7 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 594,
+        "offer_count": 604,
         "avg_price": 1556,
         "median_price": 1500,
         "avg_area": 29,
@@ -211,24 +211,24 @@
       },
       {
         "rooms": 2,
-        "offer_count": 1840,
-        "avg_price": 1886,
+        "offer_count": 1890,
+        "avg_price": 1882,
         "median_price": 1900,
         "avg_area": 42,
         "price_per_m2": 48
       },
       {
         "rooms": 3,
-        "offer_count": 922,
-        "avg_price": 1941,
+        "offer_count": 938,
+        "avg_price": 1947,
         "median_price": 2000,
         "avg_area": 55,
         "price_per_m2": 42
       },
       {
         "rooms": 4,
-        "offer_count": 139,
-        "avg_price": 1680,
+        "offer_count": 142,
+        "avg_price": 1694,
         "median_price": 1100,
         "avg_area": 66,
         "price_per_m2": 39
@@ -245,50 +245,50 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 2855,
-        "pct": 75.5
+        "offer_count": 2913,
+        "pct": 75.4
       },
       {
         "source": "otodom",
-        "offer_count": 440,
-        "pct": 11.6
+        "offer_count": 455,
+        "pct": 11.8
       },
       {
         "source": "domiporta",
-        "offer_count": 179,
-        "pct": 4.7
+        "offer_count": 186,
+        "pct": 4.8
       },
       {
         "source": "morizon",
-        "offer_count": 156,
+        "offer_count": 158,
         "pct": 4.1
       },
       {
         "source": "gratka",
-        "offer_count": 149,
+        "offer_count": 150,
         "pct": 3.9
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 586
+        "count": 592
       },
       {
         "price": 1000,
-        "count": 548
+        "count": 567
       },
       {
         "price": 1500,
-        "count": 1140
+        "count": 1165
       },
       {
         "price": 2000,
-        "count": 987
+        "count": 1006
       },
       {
         "price": 2500,
-        "count": 379
+        "count": 392
       },
       {
         "price": 3000,
@@ -296,7 +296,7 @@
       },
       {
         "price": 3500,
-        "count": 26
+        "count": 27
       },
       {
         "price": 4000,
@@ -327,13 +327,13 @@
       {
         "type": "room_mix_anomaly",
         "text": "W Białymstoku kawalerki to 17% aktywnych ofert — 6,8 pp. mniej niż średnia kraju (24%).",
-        "magnitude": 6.826579343818132,
+        "magnitude": 6.843826335443687,
         "evidence": {
-          "city_studio_pct": 16.9,
-          "national_studio_pct": 23.73,
-          "delta_pp": -6.83,
-          "city_studio_count": 594,
-          "city_total": 3515
+          "city_studio_pct": 16.81,
+          "national_studio_pct": 23.65,
+          "delta_pp": -6.84,
+          "city_studio_count": 604,
+          "city_total": 3594
         }
       }
     ]
@@ -341,65 +341,65 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-10",
+        "date": "2026-11-17",
         "day_name": "Wt",
-        "new_offers": 24
+        "new_offers": 20
       },
       {
-        "date": "2026-11-11",
+        "date": "2026-11-18",
         "day_name": "Sr",
-        "new_offers": 27
+        "new_offers": 19
       },
       {
-        "date": "2026-11-12",
+        "date": "2026-11-19",
         "day_name": "Cz",
-        "new_offers": 34
+        "new_offers": 21
       },
       {
-        "date": "2026-11-13",
+        "date": "2026-11-20",
         "day_name": "Pt",
-        "new_offers": 23
+        "new_offers": 11
       },
       {
-        "date": "2026-11-14",
+        "date": "2026-11-21",
         "day_name": "So",
-        "new_offers": 13
+        "new_offers": 18
       },
       {
-        "date": "2026-11-15",
+        "date": "2026-11-22",
         "day_name": "Nd",
-        "new_offers": 24
+        "new_offers": 11
       },
       {
-        "date": "2026-11-16",
+        "date": "2026-11-23",
         "day_name": "Pn",
-        "new_offers": 2
+        "new_offers": 10
       }
     ],
-    "total_offers": 7167,
-    "active_offers": 3785,
-    "inactive_offers": 1610,
+    "total_offers": 7282,
+    "active_offers": 3866,
+    "inactive_offers": 1611,
     "active_rate_pct": 78,
     "source_activity_7d": [
       {
-        "source": "olx",
-        "count": 113,
-        "daily_avg": 16.1
+        "source": "otodom",
+        "count": 21,
+        "daily_avg": 3.0
       },
       {
-        "source": "otodom",
-        "count": 29,
-        "daily_avg": 4.1
+        "source": "olx",
+        "count": 71,
+        "daily_avg": 10.1
       },
       {
         "source": "gratka",
-        "count": 13,
-        "daily_avg": 1.9
+        "count": 8,
+        "daily_avg": 1.1
       },
       {
         "source": "morizon",
-        "count": 13,
-        "daily_avg": 1.9
+        "count": 8,
+        "daily_avg": 1.1
       },
       {
         "source": "domiporta",
