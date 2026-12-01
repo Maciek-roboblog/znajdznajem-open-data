@@ -7,6 +7,10 @@ All data MIT licensed — free to cite. See PRESS.md for attribution guidelines.
 
 ---
 
+## Raport 2026-11 — 2026-12-01
+
+Miesięczne raporty dla 21 miast → `reports/2026-11/`
+
 ## 2026-W48 — 2026-11-23
 
 Weekly snapshot, 21 cities → `data/weekly/2026-W48/`
