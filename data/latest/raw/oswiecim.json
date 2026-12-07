@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "oswiecim",
-    "generated_at": "2026-11-23T06:01:11.421643+01:00",
+    "generated_at": "2026-12-07T05:11:46.085164+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-23T05:35:27.264946+01:00",
+    "data_as_of": "2026-12-07T04:39:48.400397+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,9 +29,9 @@
       }
     },
     "overview": {
-      "total_offers": 725,
-      "avg_price": 1739,
-      "median_price": 1650,
+      "total_offers": 777,
+      "avg_price": 1760,
+      "median_price": 1700,
       "min_price": 500,
       "max_price": 4999,
       "avg_price_per_m2": 43,
@@ -41,41 +41,41 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 177,
-        "avg_price": 1429,
-        "median_price": 1400,
+        "offer_count": 185,
+        "avg_price": 1445,
+        "median_price": 1399,
         "avg_area": 31,
         "price_per_m2": 49
       },
       {
         "rooms": 2,
-        "offer_count": 352,
-        "avg_price": 1770,
+        "offer_count": 392,
+        "avg_price": 1793,
         "median_price": 1700,
         "avg_area": 43,
-        "price_per_m2": 42
+        "price_per_m2": 43
       },
       {
         "rooms": 3,
-        "offer_count": 137,
-        "avg_price": 2160,
-        "median_price": 2100,
+        "offer_count": 142,
+        "avg_price": 2179,
+        "median_price": 2150,
         "avg_area": 59,
         "price_per_m2": 38
       },
       {
         "rooms": 4,
-        "offer_count": 14,
-        "avg_price": 2325,
-        "median_price": 2250,
+        "offer_count": 15,
+        "avg_price": 2237,
+        "median_price": 2000,
         "avg_area": 79,
-        "price_per_m2": 30
+        "price_per_m2": 31
       },
       {
         "rooms": 5,
-        "offer_count": 2,
-        "avg_price": 825,
-        "median_price": 825,
+        "offer_count": 1,
+        "avg_price": 500,
+        "median_price": 500,
         "avg_area": null,
         "price_per_m2": null
       }
@@ -83,38 +83,38 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 452,
-        "pct": 62.3
+        "offer_count": 479,
+        "pct": 61.6
       },
       {
         "source": "adresowo",
-        "offer_count": 100,
-        "pct": 13.8
+        "offer_count": 109,
+        "pct": 14.0
       },
       {
         "source": "nieruchomosci-online",
         "offer_count": 83,
-        "pct": 11.4
+        "pct": 10.7
       },
       {
         "source": "domiporta",
-        "offer_count": 42,
-        "pct": 5.8
+        "offer_count": 52,
+        "pct": 6.7
       },
       {
         "source": "otodom",
-        "offer_count": 26,
-        "pct": 3.6
+        "offer_count": 31,
+        "pct": 4.0
       },
       {
         "source": "gratka",
         "offer_count": 13,
-        "pct": 1.8
+        "pct": 1.7
       },
       {
         "source": "morizon",
-        "offer_count": 9,
-        "pct": 1.2
+        "offer_count": 10,
+        "pct": 1.3
       }
     ],
     "price_distribution": [
@@ -124,27 +124,27 @@
       },
       {
         "price": 1000,
-        "count": 188
+        "count": 196
       },
       {
         "price": 1500,
-        "count": 262
+        "count": 277
       },
       {
         "price": 2000,
-        "count": 136
+        "count": 155
       },
       {
         "price": 2500,
-        "count": 60
+        "count": 66
       },
       {
         "price": 3000,
-        "count": 21
+        "count": 23
       },
       {
         "price": 3500,
-        "count": 4
+        "count": 6
       },
       {
         "price": 4000,
@@ -158,13 +158,13 @@
     "insights": [
       {
         "type": "freshness_signal",
-        "text": "49 nowych ofert w Oświęcimiu w ostatnich 7 dniach — 80% więcej niż średnia 4-tygodniowa.",
-        "magnitude": 79.81651376146789,
+        "text": "40 nowych ofert w Oświęcimiu w ostatnich 7 dniach — 34% więcej niż średnia 4-tygodniowa.",
+        "magnitude": 34.45378151260504,
         "evidence": {
-          "last_7d_new": 49,
-          "trailing_28d_new": 109,
-          "weekly_avg_28d": 27.2,
-          "delta_pct": 79.82
+          "last_7d_new": 40,
+          "trailing_28d_new": 119,
+          "weekly_avg_28d": 29.8,
+          "delta_pct": 34.45
         }
       }
     ]
@@ -172,60 +172,80 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-17",
+        "date": "2026-12-01",
         "day_name": "Wt",
-        "new_offers": 11
-      },
-      {
-        "date": "2026-11-18",
-        "day_name": "Sr",
-        "new_offers": 13
-      },
-      {
-        "date": "2026-11-19",
-        "day_name": "Cz",
-        "new_offers": 29
-      },
-      {
-        "date": "2026-11-20",
-        "day_name": "Pt",
         "new_offers": 10
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-12-02",
+        "day_name": "Sr",
+        "new_offers": 14
+      },
+      {
+        "date": "2026-12-03",
+        "day_name": "Cz",
+        "new_offers": 8
+      },
+      {
+        "date": "2026-12-04",
+        "day_name": "Pt",
+        "new_offers": 6
+      },
+      {
+        "date": "2026-12-05",
         "day_name": "So",
         "new_offers": 5
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-12-06",
         "day_name": "Nd",
-        "new_offers": 9
+        "new_offers": 4
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "day_name": "Pn",
         "new_offers": 0
       }
     ],
-    "total_offers": 2089,
-    "active_offers": 727,
-    "inactive_offers": 841,
-    "active_rate_pct": 60,
+    "total_offers": 2196,
+    "active_offers": 779,
+    "inactive_offers": 838,
+    "active_rate_pct": 62,
     "source_activity_7d": [
       {
         "source": "adresowo",
-        "count": 12,
-        "daily_avg": 1.7
+        "count": 6,
+        "daily_avg": 0.9
       },
       {
         "source": "domiporta",
-        "count": 22,
-        "daily_avg": 3.1
+        "count": 10,
+        "daily_avg": 1.4
+      },
+      {
+        "source": "gratka",
+        "count": 1,
+        "daily_avg": 0.1
+      },
+      {
+        "source": "morizon",
+        "count": 1,
+        "daily_avg": 0.1
+      },
+      {
+        "source": "nieruchomosci-online",
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
         "source": "olx",
-        "count": 49,
-        "daily_avg": 7.0
+        "count": 52,
+        "daily_avg": 7.4
+      },
+      {
+        "source": "otodom",
+        "count": 5,
+        "daily_avg": 0.7
       }
     ]
   }

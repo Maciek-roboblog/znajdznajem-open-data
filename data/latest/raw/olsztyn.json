@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "olsztyn",
-    "generated_at": "2026-11-23T05:11:31.327879+01:00",
+    "generated_at": "2026-12-07T06:00:15.550703+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-23T04:05:51.474335+01:00",
+    "data_as_of": "2026-12-07T05:09:03.838180+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2772,
-      "avg_price": 1948,
+      "total_offers": 2900,
+      "avg_price": 1952,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 7000,
@@ -41,33 +41,33 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 456,
-        "avg_price": 1812,
+        "offer_count": 484,
+        "avg_price": 1821,
         "median_price": 1800,
         "avg_area": 29,
         "price_per_m2": 66
       },
       {
         "rooms": 2,
-        "offer_count": 1352,
-        "avg_price": 2137,
+        "offer_count": 1421,
+        "avg_price": 2136,
         "median_price": 2200,
         "avg_area": 41,
         "price_per_m2": 55
       },
       {
         "rooms": 3,
-        "offer_count": 586,
-        "avg_price": 2049,
+        "offer_count": 612,
+        "avg_price": 2055,
         "median_price": 2100,
         "avg_area": 55,
         "price_per_m2": 49
       },
       {
         "rooms": 4,
-        "offer_count": 112,
-        "avg_price": 1781,
-        "median_price": 1125,
+        "offer_count": 115,
+        "avg_price": 1755,
+        "median_price": 1100,
         "avg_area": 66,
         "price_per_m2": 44
       },
@@ -83,62 +83,62 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 2157,
+        "offer_count": 2257,
         "pct": 77.8
       },
       {
         "source": "otodom",
-        "offer_count": 214,
-        "pct": 7.7
+        "offer_count": 236,
+        "pct": 8.1
       },
       {
         "source": "gratka",
-        "offer_count": 196,
-        "pct": 7.1
+        "offer_count": 204,
+        "pct": 7.0
       },
       {
         "source": "morizon",
         "offer_count": 155,
-        "pct": 5.6
+        "pct": 5.3
       },
       {
         "source": "domiporta",
-        "offer_count": 50,
-        "pct": 1.8
+        "offer_count": 48,
+        "pct": 1.7
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 326
+        "count": 331
       },
       {
         "price": 1000,
-        "count": 425
+        "count": 442
       },
       {
         "price": 1500,
-        "count": 596
+        "count": 627
       },
       {
         "price": 2000,
-        "count": 726
+        "count": 770
       },
       {
         "price": 2500,
-        "count": 489
+        "count": 512
       },
       {
         "price": 3000,
-        "count": 124
+        "count": 127
       },
       {
         "price": 3500,
-        "count": 44
+        "count": 47
       },
       {
         "price": 4000,
-        "count": 21
+        "count": 23
       },
       {
         "price": 4500,
@@ -159,15 +159,26 @@
     ],
     "insights": [
       {
-        "type": "room_mix_anomaly",
-        "text": "W Olsztynie kawalerki to 18% aktywnych ofert — 5,6 pp. mniej niż średnia kraju (24%).",
-        "magnitude": 5.633019527398229,
+        "type": "freshness_signal",
+        "text": "98 nowych ofert w Olsztynie w ostatnich 7 dniach — 57% więcej niż średnia 4-tygodniowa.",
+        "magnitude": 56.8,
         "evidence": {
-          "city_studio_pct": 18.02,
-          "national_studio_pct": 23.65,
-          "delta_pp": -5.63,
-          "city_studio_count": 456,
-          "city_total": 2531
+          "last_7d_new": 98,
+          "trailing_28d_new": 250,
+          "weekly_avg_28d": 62.5,
+          "delta_pct": 56.8
+        }
+      },
+      {
+        "type": "room_mix_anomaly",
+        "text": "W Olsztynie kawalerki to 18% aktywnych ofert — 5,4 pp. mniej niż średnia kraju (24%).",
+        "magnitude": 5.439005891945623,
+        "evidence": {
+          "city_studio_pct": 18.22,
+          "national_studio_pct": 23.66,
+          "delta_pp": -5.44,
+          "city_studio_count": 484,
+          "city_total": 2657
         }
       }
     ]
@@ -175,70 +186,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-17",
+        "date": "2026-12-01",
         "day_name": "Wt",
-        "new_offers": 18
+        "new_offers": 19
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-02",
         "day_name": "Sr",
-        "new_offers": 7
+        "new_offers": 19
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "day_name": "Cz",
-        "new_offers": 23
+        "new_offers": 16
       },
       {
-        "date": "2026-11-20",
+        "date": "2026-12-04",
         "day_name": "Pt",
-        "new_offers": 13
+        "new_offers": 17
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-12-05",
         "day_name": "So",
-        "new_offers": 6
+        "new_offers": 10
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-12-06",
         "day_name": "Nd",
-        "new_offers": 7
+        "new_offers": 3
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "day_name": "Pn",
-        "new_offers": 7
+        "new_offers": 2
       }
     ],
-    "total_offers": 4934,
-    "active_offers": 2777,
-    "inactive_offers": 1056,
+    "total_offers": 5125,
+    "active_offers": 2905,
+    "inactive_offers": 1057,
     "active_rate_pct": 79,
     "source_activity_7d": [
       {
         "source": "otodom",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 18,
+        "daily_avg": 2.6
       },
       {
         "source": "olx",
-        "count": 54,
-        "daily_avg": 7.7
+        "count": 92,
+        "daily_avg": 13.1
       },
       {
         "source": "gratka",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 10,
+        "daily_avg": 1.4
       },
       {
         "source": "morizon",
-        "count": 14,
-        "daily_avg": 2.0
+        "count": 10,
+        "daily_avg": 1.4
       },
       {
         "source": "domiporta",
-        "count": 3,
-        "daily_avg": 0.4
+        "count": 1,
+        "daily_avg": 0.1
       }
     ]
   }

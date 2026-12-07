@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "opole",
-    "generated_at": "2026-11-23T06:01:05.531588+01:00",
+    "generated_at": "2026-12-07T06:00:16.030905+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-11-23T05:46:55.855738+01:00",
+    "data_as_of": "2026-12-07T05:27:58.376239+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2290,
-      "avg_price": 1994,
+      "total_offers": 2388,
+      "avg_price": 1992,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 8000,
@@ -41,40 +41,40 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 487,
-        "avg_price": 1832,
+        "offer_count": 507,
+        "avg_price": 1835,
         "median_price": 1850,
         "avg_area": 30,
         "price_per_m2": 66
       },
       {
         "rooms": 2,
-        "offer_count": 1072,
-        "avg_price": 2109,
+        "offer_count": 1112,
+        "avg_price": 2110,
         "median_price": 2100,
         "avg_area": 44,
-        "price_per_m2": 51
+        "price_per_m2": 50
       },
       {
         "rooms": 3,
-        "offer_count": 452,
-        "avg_price": 2237,
+        "offer_count": 471,
+        "avg_price": 2229,
         "median_price": 2300,
         "avg_area": 59,
         "price_per_m2": 45
       },
       {
         "rooms": 4,
-        "offer_count": 87,
-        "avg_price": 2011,
-        "median_price": 1350,
+        "offer_count": 91,
+        "avg_price": 2058,
+        "median_price": 1400,
         "avg_area": 73,
         "price_per_m2": 45
       },
       {
         "rooms": 5,
-        "offer_count": 24,
-        "avg_price": 1367,
+        "offer_count": 26,
+        "avg_price": 1342,
         "median_price": 1150,
         "avg_area": 82,
         "price_per_m2": 30
@@ -83,66 +83,66 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1792,
-        "pct": 78.3
+        "offer_count": 1871,
+        "pct": 78.4
       },
       {
         "source": "otodom",
-        "offer_count": 268,
+        "offer_count": 279,
         "pct": 11.7
       },
       {
         "source": "domiporta",
-        "offer_count": 123,
-        "pct": 5.4
+        "offer_count": 126,
+        "pct": 5.3
       },
       {
         "source": "gratka",
-        "offer_count": 61,
+        "offer_count": 65,
         "pct": 2.7
       },
       {
         "source": "morizon",
-        "offer_count": 46,
+        "offer_count": 47,
         "pct": 2.0
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 154
+        "count": 171
       },
       {
         "price": 1000,
-        "count": 415
+        "count": 421
       },
       {
         "price": 1500,
-        "count": 546
+        "count": 573
       },
       {
         "price": 2000,
-        "count": 597
+        "count": 621
       },
       {
         "price": 2500,
-        "count": 388
+        "count": 405
       },
       {
         "price": 3000,
-        "count": 106
+        "count": 108
       },
       {
         "price": 3500,
-        "count": 54
+        "count": 57
       },
       {
         "price": 4000,
-        "count": 8
+        "count": 9
       },
       {
         "price": 4500,
-        "count": 10
+        "count": 11
       },
       {
         "price": 5000,
@@ -169,75 +169,87 @@
         "count": 1
       }
     ],
-    "insights": []
+    "insights": [
+      {
+        "type": "freshness_signal",
+        "text": "74 nowych ofert w Opolu w ostatnich 7 dniach — 36% więcej niż średnia 4-tygodniowa.",
+        "magnitude": 36.405529953917046,
+        "evidence": {
+          "last_7d_new": 74,
+          "trailing_28d_new": 217,
+          "weekly_avg_28d": 54.2,
+          "delta_pct": 36.41
+        }
+      }
+    ]
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-11-17",
+        "date": "2026-12-01",
         "day_name": "Wt",
-        "new_offers": 15
+        "new_offers": 34
       },
       {
-        "date": "2026-11-18",
+        "date": "2026-12-02",
         "day_name": "Sr",
-        "new_offers": 27
+        "new_offers": 22
       },
       {
-        "date": "2026-11-19",
+        "date": "2026-12-03",
         "day_name": "Cz",
-        "new_offers": 10
+        "new_offers": 12
       },
       {
-        "date": "2026-11-20",
+        "date": "2026-12-04",
         "day_name": "Pt",
-        "new_offers": 20
+        "new_offers": 6
       },
       {
-        "date": "2026-11-21",
+        "date": "2026-12-05",
         "day_name": "So",
-        "new_offers": 14
+        "new_offers": 4
       },
       {
-        "date": "2026-11-22",
+        "date": "2026-12-06",
         "day_name": "Nd",
-        "new_offers": 20
+        "new_offers": 26
       },
       {
-        "date": "2026-11-23",
+        "date": "2026-12-07",
         "day_name": "Pn",
-        "new_offers": 3
+        "new_offers": 2
       }
     ],
-    "total_offers": 4393,
-    "active_offers": 2292,
-    "inactive_offers": 898,
-    "active_rate_pct": 80,
+    "total_offers": 4613,
+    "active_offers": 2390,
+    "inactive_offers": 897,
+    "active_rate_pct": 81,
     "source_activity_7d": [
       {
-        "source": "otodom",
-        "count": 12,
-        "daily_avg": 1.7
+        "source": "olx",
+        "count": 121,
+        "daily_avg": 17.3
       },
       {
-        "source": "olx",
-        "count": 101,
-        "daily_avg": 14.4
+        "source": "otodom",
+        "count": 18,
+        "daily_avg": 2.6
       },
       {
         "source": "gratka",
-        "count": 2,
-        "daily_avg": 0.3
+        "count": 6,
+        "daily_avg": 0.9
       },
       {
         "source": "morizon",
-        "count": 2,
-        "daily_avg": 0.3
+        "count": 6,
+        "daily_avg": 0.9
       },
       {
         "source": "domiporta",
-        "count": 13,
-        "daily_avg": 1.9
+        "count": 6,
+        "daily_avg": 0.9
       }
     ]
   }
