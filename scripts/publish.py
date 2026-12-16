@@ -214,7 +214,7 @@ def render_report(month: str, city: dict, r: dict) -> str:
     parts = [
         f"# Rynek wynajmu: {name} — raport {label}",
         "",
-        "> **Open data z monitorowanych źródeł najmu** · ZnajdzNajem · MIT license · wolno cytować",
+        "> **Open data z monitorowanych źródeł najmu** · ZnajdzNajem · CC BY 4.0 · wolno cytować z podaniem źródła",
         "",
         "## Headlines (tweetable)",
         "",
@@ -278,8 +278,8 @@ def render_report(month: str, city: dict, r: dict) -> str:
         "",
         "## Licencja",
         "",
-        "MIT — wolno cytować, forkować, remixować. Preferowana atrybucja: "
-        "ZnajdzNajem open data (<https://github.com/Maciek-roboblog/znajdznajem-open-data>)",
+        "CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. "
+        "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).",
         "",
         "---",
         "",
@@ -317,7 +317,7 @@ def monthly(cities: list[dict], dry_run: bool) -> None:
         write(out / "README.md", "\n".join([
             f"# Rynek wynajmu w Polsce — raport {label}",
             "",
-            "> **Open data z monitorowanych źródeł najmu** · ZnajdzNajem · MIT license · wolno cytować",
+            "> **Open data z monitorowanych źródeł najmu** · ZnajdzNajem · CC BY 4.0 · wolno cytować z podaniem źródła",
             "",
             f"## Miasta w tym raporcie ({len(done)})",
             "",
@@ -332,7 +332,8 @@ def monthly(cities: list[dict], dry_run: bool) -> None:
             "",
             "## Licencja",
             "",
-            "MIT — wolno cytować, forkować, remixować.",
+            "CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. "
+            "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).",
             "",
         ]))
         # snapshot for month M is produced by the app on the 1st of M+1 → date the commit there

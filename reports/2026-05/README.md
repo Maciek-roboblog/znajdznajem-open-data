@@ -1,6 +1,6 @@
 # Rynek wynajmu w Polsce — raport maj 2026
 
-> **Open data z 10 portali rental** · ZnajdzNajem · MIT license · wolno cytować
+> **Open data z 10 portali rental** · ZnajdzNajem · CC BY 4.0 · wolno cytować z podaniem źródła
 
 ## Miasta w tym raporcie (8)
 
@@ -21,4 +21,4 @@ admin@znajdznajem.pl · [PRESS.md](../../PRESS.md)
 
 ## Licencja
 
-MIT — wolno cytować, forkować, remixować.
+CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).

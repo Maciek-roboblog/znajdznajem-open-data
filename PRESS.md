@@ -24,4 +24,4 @@ For quotes, custom data cuts, or interview requests:
 
 ## License reminder
 
-MIT — redistribution and modification allowed, attribution appreciated.
+Data: CC BY 4.0 — redistribution and modification allowed, attribution required: `Źródło: znajdznajem.pl, CC BY 4.0` (see `LICENSE-DATA`). Code in `scripts/`: MIT.

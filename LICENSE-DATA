@@ -1,0 +1,47 @@
+Licencja danych / Data license
+==============================
+
+Dane opublikowane w tym repozytorium (pliki CSV i JSON w katalogach `data/`,
+`reports/` i `charts/`, a także teksty raportów w `reports/`) są udostępnione
+na licencji
+
+    Creative Commons Uznanie autorstwa 4.0 Międzynarodowe (CC BY 4.0)
+
+Pełny tekst licencji (legalcode):
+  https://creativecommons.org/licenses/by/4.0/legalcode.pl
+Przystępne streszczenie (deed):
+  https://creativecommons.org/licenses/by/4.0/deed.pl
+Identyfikator SPDX: CC-BY-4.0
+
+Wolno Ci udostępniać, kopiować, przetwarzać i używać danych także komercyjnie,
+pod warunkiem uznania autorstwa. Uznanie autorstwa oznacza:
+
+  1. podanie źródła,
+  2. link do licencji,
+  3. wskazanie, czy dokonano zmian w danych.
+
+Wzór atrybucji:
+
+    Źródło: znajdznajem.pl, CC BY 4.0
+
+Wersja z linkami (HTML / Markdown):
+
+    Źródło: [znajdznajem.pl](https://znajdznajem.pl),
+    [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl)
+
+Licencja obejmuje zagregowane statystyki (liczby aktywnych ofert, mediany cen,
+ceny za m², rozkłady). Nie obejmuje treści ogłoszeń ani zdjęć, które pozostają
+własnością źródłowych portali; repozytorium ich nie zawiera.
+
+Kod (`scripts/`) pozostaje na licencji MIT — zob. plik `LICENSE`.
+
+---
+
+The data published in this repository (CSV and JSON files under `data/`,
+`reports/` and `charts/`, and the report texts under `reports/`) is licensed
+under the Creative Commons Attribution 4.0 International license (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: "Source: znajdznajem.pl, CC BY 4.0" (or the Polish form above),
+with a link to the license and an indication of whether changes were made.
+The code in `scripts/` remains under the MIT license (see `LICENSE`).
