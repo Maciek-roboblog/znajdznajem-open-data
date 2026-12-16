@@ -279,7 +279,7 @@ def render_report(month: str, city: dict, r: dict) -> str:
         "## Licencja",
         "",
         "CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. "
-        "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA)",
+        "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).",
         "",
         "---",
         "",
@@ -333,7 +333,7 @@ def monthly(cities: list[dict], dry_run: bool) -> None:
             "## Licencja",
             "",
             "CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. "
-            "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA)",
+            "Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).",
             "",
         ]))
         # snapshot for month M is produced by the app on the 1st of M+1 → date the commit there

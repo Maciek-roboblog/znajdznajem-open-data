@@ -1,6 +1,6 @@
 # Rynek wynajmu: Warszawa — raport marzec 2026
 
-> **Open data z 10 portali rental** · ZnajdzNajem · MIT license · wolno cytować
+> **Open data z 10 portali rental** · ZnajdzNajem · CC BY 4.0 · wolno cytować z podaniem źródła
 
 ## Headlines (tweetable)
 
@@ -107,7 +107,7 @@ admin@znajdznajem.pl · [PRESS.md](../../PRESS.md)
 
 ## Licencja
 
-MIT — wolno cytować, forkować, remixować. Preferowana atrybucja: ZnajdzNajem open data (<https://github.com/Maciek-roboblog/znajdznajem-open-data>)
+CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).
 
 ---
 

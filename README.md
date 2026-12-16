@@ -53,4 +53,4 @@ Attribution required for data (CC BY 4.0). Suggested form:
 
 With links: `Źródło: [znajdznajem.pl](https://znajdznajem.pl), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl)`. Mention whether you changed the data.
 
-The license covers aggregated statistics only. Listing texts and photos belong to the source portals and are not part of this repository. Files published earlier that still say "MIT" in their footer refer to the same data — `LICENSE-DATA` is authoritative (see CHANGELOG, 2026-12-16).
+The license covers aggregated statistics only. Listing texts and photos belong to the source portals and are not part of this repository.

@@ -6,7 +6,7 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "Rynek wynajmu w Krakowie — raport kwiecień 2026",
-  "description": "Miesięczny agregat aktywnych ofert wynajmu w Krakowie (kwiecień 2026). 6 014 aktywnych ofert · mediana 2 500 zł miesięcznie. Źródło: agregat z 10 polskich portali ogłoszeniowych (OLX, Otodom, Gratka, Morizon i 6 innych). Aktualizacja: tygodniowa. License: MIT.",
+  "description": "Miesięczny agregat aktywnych ofert wynajmu w Krakowie (kwiecień 2026). 6 014 aktywnych ofert · mediana 2 500 zł miesięcznie. Źródło: agregat z 10 polskich portali ogłoszeniowych (OLX, Otodom, Gratka, Morizon i 6 innych). Aktualizacja: tygodniowa. License: CC BY 4.0.",
   "url": "https://github.com/Maciek-roboblog/znajdznajem-open-data/blob/main/reports/2026-04/krakow.md",
   "sameAs": "https://znajdznajem.pl/krakow/raport",
   "temporalCoverage": "2026-04",
@@ -28,7 +28,7 @@
       "contactType": "Press"
     }
   },
-  "license": "https://opensource.org/licenses/MIT",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "isAccessibleForFree": true,
   "keywords": [
     "rynek najmu",
@@ -88,7 +88,7 @@
 
 ![Rynek wynajmu w Krakowie — kwiecień 2026](krakow-og.png)
 
-> **Open data z 10 portali rental** · ZnajdzNajem · MIT license · wolno cytować
+> **Open data z 10 portali rental** · ZnajdzNajem · CC BY 4.0 · wolno cytować z podaniem źródła
 
 ## Headlines (tweetable)
 
@@ -149,8 +149,7 @@ Pełna metodologia: <https://github.com/Maciek-roboblog/znajdznajem-open-data/bl
 
 ## Licencja
 
-MIT — wolno cytować, forkować, remixować. Preferowana atrybucja: 
-> ZnajdzNajem open data (<https://github.com/Maciek-roboblog/znajdznajem-open-data>)
+CC BY 4.0 — wolno cytować, forkować, remixować pod warunkiem uznania autorstwa. Atrybucja: „Źródło: znajdznajem.pl, CC BY 4.0”. Licencja: [LICENSE-DATA](../../LICENSE-DATA).
 
 ---
 
