@@ -3,7 +3,9 @@
 Weekly snapshots of ZnajdzNajem open rental data. Each entry shows a high-level
 market summary. Full data in data/weekly/ and reports/.
 
-All data MIT licensed — free to cite. See PRESS.md for attribution guidelines.
+Data licensed under CC BY 4.0 (attribution required, see `LICENSE-DATA`); code under MIT. See PRESS.md for attribution guidelines.
+
+License change 2026-12-16: data moved from MIT to CC BY 4.0 (consistent with the znajdznajem.pl API, CSV and reports). Footers of files generated earlier may still say MIT.
 
 ---
 
