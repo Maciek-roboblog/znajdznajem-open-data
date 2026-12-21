@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "rzeszow",
-    "generated_at": "2026-12-14T05:10:30.336602+01:00",
+    "generated_at": "2026-12-21T06:00:16.467657+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-12-14T04:33:03.991822+01:00",
+    "data_as_of": "2026-12-21T04:14:41.382606+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 5551,
-      "avg_price": 1963,
+      "total_offers": 5670,
+      "avg_price": 1967,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 15000,
@@ -47,15 +47,15 @@
       },
       {
         "name": "Śródmieście",
-        "offer_count": 198,
-        "avg_price": 2658,
+        "offer_count": 205,
+        "avg_price": 2657,
         "min_price": 750,
         "max_price": 15000
       },
       {
         "name": "Przybyszówka",
-        "offer_count": 69,
-        "avg_price": 2573,
+        "offer_count": 71,
+        "avg_price": 2605,
         "min_price": 850,
         "max_price": 8000
       },
@@ -67,60 +67,60 @@
         "max_price": 5900
       },
       {
-        "name": "Słocina",
-        "offer_count": 69,
-        "avg_price": 2453,
-        "min_price": 1100,
-        "max_price": 6500
-      },
-      {
         "name": "Drabinianka",
-        "offer_count": 356,
-        "avg_price": 2442,
+        "offer_count": 363,
+        "avg_price": 2445,
         "min_price": 700,
         "max_price": 7000
       },
       {
+        "name": "Słocina",
+        "offer_count": 72,
+        "avg_price": 2445,
+        "min_price": 1100,
+        "max_price": 6500
+      },
+      {
         "name": "Pobitno",
-        "offer_count": 55,
-        "avg_price": 2333,
+        "offer_count": 56,
+        "avg_price": 2325,
         "min_price": 650,
         "max_price": 5500
       },
       {
         "name": "Staromieście",
-        "offer_count": 129,
-        "avg_price": 2312,
+        "offer_count": 134,
+        "avg_price": 2320,
         "min_price": 700,
         "max_price": 7000
       },
       {
-        "name": "Biała",
-        "offer_count": 11,
-        "avg_price": 2304,
-        "min_price": 1500,
-        "max_price": 3200
-      },
-      {
         "name": "Mieszka I",
-        "offer_count": 141,
-        "avg_price": 2292,
+        "offer_count": 142,
+        "avg_price": 2311,
         "min_price": 700,
         "max_price": 7200
       },
       {
-        "name": "Paderewskiego",
-        "offer_count": 89,
-        "avg_price": 2192,
-        "min_price": 650,
-        "max_price": 4600
+        "name": "Biała",
+        "offer_count": 11,
+        "avg_price": 2295,
+        "min_price": 1500,
+        "max_price": 3100
       },
       {
         "name": "Krakowska-Południe",
-        "offer_count": 43,
-        "avg_price": 2185,
+        "offer_count": 44,
+        "avg_price": 2192,
         "min_price": 800,
         "max_price": 3300
+      },
+      {
+        "name": "Paderewskiego",
+        "offer_count": 93,
+        "avg_price": 2188,
+        "min_price": 650,
+        "max_price": 4600
       },
       {
         "name": "Zwięczyca",
@@ -131,15 +131,15 @@
       },
       {
         "name": "Wilkowyja",
-        "offer_count": 67,
-        "avg_price": 2166,
+        "offer_count": 69,
+        "avg_price": 2159,
         "min_price": 1000,
         "max_price": 4400
       },
       {
         "name": "Nowe Miasto",
-        "offer_count": 180,
-        "avg_price": 2138,
+        "offer_count": 183,
+        "avg_price": 2146,
         "min_price": 600,
         "max_price": 8000
       },
@@ -152,8 +152,8 @@
       },
       {
         "name": "Zalesie",
-        "offer_count": 81,
-        "avg_price": 2070,
+        "offer_count": 82,
+        "avg_price": 2075,
         "min_price": 650,
         "max_price": 4700
       },
@@ -166,14 +166,14 @@
       },
       {
         "name": "Baranówka",
-        "offer_count": 82,
-        "avg_price": 1927,
+        "offer_count": 84,
+        "avg_price": 1915,
         "min_price": 780,
         "max_price": 5000
       },
       {
         "name": "1000-lecia",
-        "offer_count": 88,
+        "offer_count": 89,
         "avg_price": 1894,
         "min_price": 700,
         "max_price": 3900
@@ -182,33 +182,33 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 804,
-        "avg_price": 1750,
+        "offer_count": 819,
+        "avg_price": 1754,
         "median_price": 1750,
         "avg_area": 31,
         "price_per_m2": 63
       },
       {
         "rooms": 2,
-        "offer_count": 2428,
-        "avg_price": 2068,
+        "offer_count": 2490,
+        "avg_price": 2069,
         "median_price": 2100,
         "avg_area": 43,
         "price_per_m2": 52
       },
       {
         "rooms": 3,
-        "offer_count": 1426,
-        "avg_price": 2191,
-        "median_price": 2300,
-        "avg_area": 56,
+        "offer_count": 1460,
+        "avg_price": 2197,
+        "median_price": 2350,
+        "avg_area": 57,
         "price_per_m2": 45
       },
       {
         "rooms": 4,
-        "offer_count": 334,
-        "avg_price": 2285,
-        "median_price": 1300,
+        "offer_count": 337,
+        "avg_price": 2296,
+        "median_price": 1350,
         "avg_area": 72,
         "price_per_m2": 46
       },
@@ -224,70 +224,70 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 3818,
-        "pct": 68.8
+        "offer_count": 3897,
+        "pct": 68.7
       },
       {
         "source": "otodom",
-        "offer_count": 849,
-        "pct": 15.3
+        "offer_count": 878,
+        "pct": 15.5
       },
       {
         "source": "domiporta",
-        "offer_count": 389,
-        "pct": 7.0
+        "offer_count": 400,
+        "pct": 7.1
       },
       {
         "source": "gratka",
         "offer_count": 269,
-        "pct": 4.8
+        "pct": 4.7
       },
       {
         "source": "morizon",
         "offer_count": 226,
-        "pct": 4.1
+        "pct": 4.0
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 822
+        "count": 825
       },
       {
         "price": 1000,
-        "count": 728
+        "count": 736
       },
       {
         "price": 1500,
-        "count": 1080
+        "count": 1113
       },
       {
         "price": 2000,
-        "count": 1624
+        "count": 1661
       },
       {
         "price": 2500,
-        "count": 802
+        "count": 827
       },
       {
         "price": 3000,
-        "count": 279
+        "count": 289
       },
       {
         "price": 3500,
-        "count": 110
+        "count": 112
       },
       {
         "price": 4000,
-        "count": 33
+        "count": 34
       },
       {
         "price": 4500,
-        "count": 25
+        "count": 26
       },
       {
         "price": 5000,
-        "count": 11
+        "count": 10
       },
       {
         "price": 5500,
@@ -333,14 +333,14 @@
     "insights": [
       {
         "type": "room_mix_anomaly",
-        "text": "W Rzeszowie kawalerki to 16% aktywnych ofert — 7,7 pp. mniej niż średnia kraju (24%).",
-        "magnitude": 7.73058745703927,
+        "text": "W Rzeszowie kawalerki to 16% aktywnych ofert — 7,8 pp. mniej niż średnia kraju (24%).",
+        "magnitude": 7.768022739258155,
         "evidence": {
-          "city_studio_pct": 16.0,
-          "national_studio_pct": 23.73,
-          "delta_pp": -7.73,
-          "city_studio_count": 804,
-          "city_total": 5024
+          "city_studio_pct": 15.94,
+          "national_studio_pct": 23.71,
+          "delta_pp": -7.77,
+          "city_studio_count": 819,
+          "city_total": 5138
         }
       }
     ]
@@ -348,70 +348,60 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "day_name": "Wt",
-        "new_offers": 21
+        "new_offers": 22
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "day_name": "Sr",
+        "new_offers": 29
+      },
+      {
+        "date": "2026-12-17",
+        "day_name": "Cz",
+        "new_offers": 27
+      },
+      {
+        "date": "2026-12-18",
+        "day_name": "Pt",
         "new_offers": 23
       },
       {
-        "date": "2026-12-10",
-        "day_name": "Cz",
-        "new_offers": 38
-      },
-      {
-        "date": "2026-12-11",
-        "day_name": "Pt",
-        "new_offers": 21
-      },
-      {
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "day_name": "So",
         "new_offers": 8
       },
       {
-        "date": "2026-12-13",
+        "date": "2026-12-20",
         "day_name": "Nd",
-        "new_offers": 15
+        "new_offers": 9
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "day_name": "Pn",
-        "new_offers": 7
+        "new_offers": 5
       }
     ],
-    "total_offers": 11743,
-    "active_offers": 5560,
-    "inactive_offers": 2669,
-    "active_rate_pct": 77,
+    "total_offers": 11892,
+    "active_offers": 5679,
+    "inactive_offers": 2667,
+    "active_rate_pct": 78,
     "source_activity_7d": [
       {
-        "source": "olx",
-        "count": 88,
-        "daily_avg": 12.6
-      },
-      {
         "source": "otodom",
-        "count": 64,
-        "daily_avg": 9.1
+        "count": 53,
+        "daily_avg": 7.6
       },
       {
-        "source": "gratka",
-        "count": 5,
-        "daily_avg": 0.7
-      },
-      {
-        "source": "morizon",
-        "count": 5,
-        "daily_avg": 0.7
+        "source": "olx",
+        "count": 89,
+        "daily_avg": 12.7
       },
       {
         "source": "domiporta",
-        "count": 17,
-        "daily_avg": 2.4
+        "count": 14,
+        "daily_avg": 2.0
       }
     ]
   }

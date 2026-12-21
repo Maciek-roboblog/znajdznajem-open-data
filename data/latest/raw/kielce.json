@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "kielce",
-    "generated_at": "2026-12-14T06:00:15.672928+01:00",
+    "generated_at": "2026-12-21T06:00:08.561174+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-12-14T04:23:12.945817+01:00",
+    "data_as_of": "2026-12-21T05:02:53.010614+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2717,
-      "avg_price": 1752,
+      "total_offers": 2753,
+      "avg_price": 1753,
       "median_price": 1700,
       "min_price": 500,
       "max_price": 9000,
@@ -41,15 +41,15 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 713,
-        "avg_price": 1546,
+        "offer_count": 723,
+        "avg_price": 1547,
         "median_price": 1500,
         "avg_area": 30,
         "price_per_m2": 54
       },
       {
         "rooms": 2,
-        "offer_count": 1317,
+        "offer_count": 1332,
         "avg_price": 1854,
         "median_price": 1800,
         "avg_area": 43,
@@ -57,16 +57,16 @@
       },
       {
         "rooms": 3,
-        "offer_count": 471,
-        "avg_price": 1955,
+        "offer_count": 479,
+        "avg_price": 1954,
         "median_price": 2000,
         "avg_area": 59,
         "price_per_m2": 39
       },
       {
         "rooms": 4,
-        "offer_count": 78,
-        "avg_price": 1737,
+        "offer_count": 81,
+        "avg_price": 1778,
         "median_price": 1100,
         "avg_area": 75,
         "price_per_m2": 36
@@ -83,23 +83,23 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1901,
-        "pct": 70.0
+        "offer_count": 1931,
+        "pct": 70.1
       },
       {
         "source": "otodom",
-        "offer_count": 320,
-        "pct": 11.8
+        "offer_count": 322,
+        "pct": 11.7
       },
       {
         "source": "domiporta",
-        "offer_count": 188,
-        "pct": 6.9
+        "offer_count": 192,
+        "pct": 7.0
       },
       {
         "source": "gratka",
         "offer_count": 185,
-        "pct": 6.8
+        "pct": 6.7
       },
       {
         "source": "morizon",
@@ -110,23 +110,23 @@
     "price_distribution": [
       {
         "price": 500,
-        "count": 295
+        "count": 296
       },
       {
         "price": 1000,
-        "count": 599
+        "count": 603
       },
       {
         "price": 1500,
-        "count": 897
+        "count": 916
       },
       {
         "price": 2000,
-        "count": 548
+        "count": 556
       },
       {
         "price": 2500,
-        "count": 286
+        "count": 289
       },
       {
         "price": 3000,
@@ -134,7 +134,7 @@
       },
       {
         "price": 3500,
-        "count": 18
+        "count": 19
       },
       {
         "price": 4000,
@@ -161,75 +161,87 @@
         "count": 1
       }
     ],
-    "insights": []
+    "insights": [
+      {
+        "type": "freshness_signal",
+        "text": "38 nowych ofert w Kielcach w ostatnich 7 dniach — 30% mniej niż średnia 4-tygodniowa.",
+        "magnitude": 29.629629629629626,
+        "evidence": {
+          "last_7d_new": 38,
+          "trailing_28d_new": 216,
+          "weekly_avg_28d": 54.0,
+          "delta_pct": -29.63
+        }
+      }
+    ]
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "day_name": "Wt",
-        "new_offers": 14
+        "new_offers": 9
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "day_name": "Sr",
-        "new_offers": 19
+        "new_offers": 7
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "day_name": "Cz",
-        "new_offers": 20
+        "new_offers": 5
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "day_name": "Pt",
         "new_offers": 7
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-19",
         "day_name": "So",
+        "new_offers": 4
+      },
+      {
+        "date": "2026-12-20",
+        "day_name": "Nd",
         "new_offers": 5
       },
       {
-        "date": "2026-12-13",
-        "day_name": "Nd",
-        "new_offers": 7
-      },
-      {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "day_name": "Pn",
-        "new_offers": 1
+        "new_offers": 0
       }
     ],
-    "total_offers": 5104,
-    "active_offers": 2721,
-    "inactive_offers": 882,
+    "total_offers": 5152,
+    "active_offers": 2757,
+    "inactive_offers": 881,
     "active_rate_pct": 83,
     "source_activity_7d": [
       {
-        "source": "otodom",
-        "count": 16,
-        "daily_avg": 2.3
-      },
-      {
-        "source": "olx",
-        "count": 50,
-        "daily_avg": 7.1
+        "source": "domiporta",
+        "count": 4,
+        "daily_avg": 0.6
       },
       {
         "source": "gratka",
-        "count": 5,
-        "daily_avg": 0.7
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
         "source": "morizon",
-        "count": 3,
-        "daily_avg": 0.4
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
-        "source": "domiporta",
-        "count": 19,
-        "daily_avg": 2.7
+        "source": "olx",
+        "count": 37,
+        "daily_avg": 5.3
+      },
+      {
+        "source": "otodom",
+        "count": 7,
+        "daily_avg": 1.0
       }
     ]
   }

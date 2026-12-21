@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "gliwice",
-    "generated_at": "2026-12-14T06:00:13.941329+01:00",
+    "generated_at": "2026-12-21T05:56:28.666544+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-12-14T05:58:06.349208+01:00",
+    "data_as_of": "2026-12-21T05:56:23.955391+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2195,
-      "avg_price": 1957,
+      "total_offers": 2250,
+      "avg_price": 1961,
       "median_price": 1900,
       "min_price": 500,
       "max_price": 7900,
@@ -41,35 +41,35 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 614,
-        "avg_price": 1614,
+        "offer_count": 627,
+        "avg_price": 1616,
         "median_price": 1600,
         "avg_area": 31,
         "price_per_m2": 59
       },
       {
         "rooms": 2,
-        "offer_count": 1062,
-        "avg_price": 2051,
+        "offer_count": 1095,
+        "avg_price": 2055,
         "median_price": 2000,
         "avg_area": 44,
         "price_per_m2": 48
       },
       {
         "rooms": 3,
-        "offer_count": 350,
-        "avg_price": 2439,
+        "offer_count": 356,
+        "avg_price": 2444,
         "median_price": 2500,
         "avg_area": 62,
         "price_per_m2": 44
       },
       {
         "rooms": 4,
-        "offer_count": 70,
-        "avg_price": 2278,
+        "offer_count": 72,
+        "avg_price": 2285,
         "median_price": 2325,
         "avg_area": 83,
-        "price_per_m2": 35
+        "price_per_m2": 36
       },
       {
         "rooms": 5,
@@ -83,62 +83,62 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1313,
+        "offer_count": 1346,
         "pct": 59.8
       },
       {
         "source": "otodom",
-        "offer_count": 505,
-        "pct": 23.0
+        "offer_count": 525,
+        "pct": 23.3
       },
       {
         "source": "gratka",
         "offer_count": 206,
-        "pct": 9.4
+        "pct": 9.2
       },
       {
         "source": "morizon",
         "offer_count": 111,
-        "pct": 5.1
+        "pct": 4.9
       },
       {
         "source": "domiporta",
-        "offer_count": 60,
-        "pct": 2.7
+        "offer_count": 62,
+        "pct": 2.8
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 171
+        "count": 173
       },
       {
         "price": 1000,
-        "count": 299
+        "count": 304
       },
       {
         "price": 1500,
-        "count": 746
+        "count": 762
       },
       {
         "price": 2000,
-        "count": 512
+        "count": 526
       },
       {
         "price": 2500,
-        "count": 289
+        "count": 301
       },
       {
         "price": 3000,
-        "count": 100
+        "count": 104
       },
       {
         "price": 3500,
-        "count": 44
+        "count": 45
       },
       {
         "price": 4000,
-        "count": 16
+        "count": 17
       },
       {
         "price": 4500,
@@ -164,14 +164,14 @@
     "insights": [
       {
         "type": "room_mix_anomaly",
-        "text": "W Gliwicach kawalerki to 29% aktywnych ofert — 5,3 pp. więcej niż średnia kraju (24%).",
-        "magnitude": 5.271378621001478,
+        "text": "W Gliwicach kawalerki to 29% aktywnych ofert — 5,2 pp. więcej niż średnia kraju (24%).",
+        "magnitude": 5.172622903014204,
         "evidence": {
-          "city_studio_pct": 29.0,
-          "national_studio_pct": 23.73,
-          "delta_pp": 5.27,
-          "city_studio_count": 614,
-          "city_total": 2117
+          "city_studio_pct": 28.88,
+          "national_studio_pct": 23.71,
+          "delta_pp": 5.17,
+          "city_studio_count": 627,
+          "city_total": 2171
         }
       }
     ]
@@ -179,70 +179,70 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "day_name": "Wt",
-        "new_offers": 39
-      },
-      {
-        "date": "2026-12-09",
-        "day_name": "Sr",
-        "new_offers": 11
-      },
-      {
-        "date": "2026-12-10",
-        "day_name": "Cz",
-        "new_offers": 8
-      },
-      {
-        "date": "2026-12-11",
-        "day_name": "Pt",
         "new_offers": 12
       },
       {
-        "date": "2026-12-12",
+        "date": "2026-12-16",
+        "day_name": "Sr",
+        "new_offers": 12
+      },
+      {
+        "date": "2026-12-17",
+        "day_name": "Cz",
+        "new_offers": 10
+      },
+      {
+        "date": "2026-12-18",
+        "day_name": "Pt",
+        "new_offers": 9
+      },
+      {
+        "date": "2026-12-19",
         "day_name": "So",
         "new_offers": 3
       },
       {
-        "date": "2026-12-13",
+        "date": "2026-12-20",
         "day_name": "Nd",
-        "new_offers": 4
+        "new_offers": 8
       },
       {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "day_name": "Pn",
         "new_offers": 0
       }
     ],
-    "total_offers": 4518,
-    "active_offers": 2196,
-    "inactive_offers": 836,
-    "active_rate_pct": 81,
+    "total_offers": 4590,
+    "active_offers": 2250,
+    "inactive_offers": 834,
+    "active_rate_pct": 82,
     "source_activity_7d": [
       {
         "source": "domiporta",
-        "count": 6,
-        "daily_avg": 0.9
+        "count": 5,
+        "daily_avg": 0.7
       },
       {
         "source": "gratka",
-        "count": 4,
-        "daily_avg": 0.6
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
         "source": "morizon",
-        "count": 4,
-        "daily_avg": 0.6
+        "count": 1,
+        "daily_avg": 0.1
       },
       {
         "source": "olx",
-        "count": 47,
-        "daily_avg": 6.7
+        "count": 41,
+        "daily_avg": 5.9
       },
       {
         "source": "otodom",
-        "count": 32,
-        "daily_avg": 4.6
+        "count": 25,
+        "daily_avg": 3.6
       }
     ]
   }

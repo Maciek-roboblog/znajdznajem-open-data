@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "szczecin",
-    "generated_at": "2026-12-14T06:00:25.820705+01:00",
+    "generated_at": "2026-12-21T06:00:17.542504+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-12-14T04:11:27.932869+01:00",
+    "data_as_of": "2026-12-21T05:20:38.536267+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,54 +29,54 @@
       }
     },
     "overview": {
-      "total_offers": 6088,
-      "avg_price": 2331,
+      "total_offers": 6184,
+      "avg_price": 2332,
       "median_price": 2300,
       "min_price": 500,
-      "max_price": 11900,
+      "max_price": 12000,
       "avg_price_per_m2": 61,
       "avg_area": 44
     },
     "districts": [
       {
         "name": "Stare Miasto",
-        "offer_count": 97,
-        "avg_price": 2836,
+        "offer_count": 98,
+        "avg_price": 2833,
         "min_price": 1100,
         "max_price": 5500
       },
       {
         "name": "Śródmieście",
-        "offer_count": 999,
-        "avg_price": 2690,
+        "offer_count": 1012,
+        "avg_price": 2692,
         "min_price": 680,
-        "max_price": 11900
+        "max_price": 12000
       },
       {
         "name": "Prawobrzeże",
-        "offer_count": 101,
-        "avg_price": 2663,
+        "offer_count": 99,
+        "avg_price": 2649,
         "min_price": 800,
         "max_price": 6500
       },
       {
         "name": "Warszewo",
-        "offer_count": 186,
-        "avg_price": 2625,
+        "offer_count": 189,
+        "avg_price": 2627,
         "min_price": 850,
         "max_price": 5200
       },
       {
         "name": "Zachód",
-        "offer_count": 475,
-        "avg_price": 2598,
+        "offer_count": 485,
+        "avg_price": 2585,
         "min_price": 750,
         "max_price": 7500
       },
       {
         "name": "Północ",
-        "offer_count": 166,
-        "avg_price": 2575,
+        "offer_count": 170,
+        "avg_price": 2571,
         "min_price": 900,
         "max_price": 4900
       },
@@ -89,45 +89,38 @@
       },
       {
         "name": "Gumieńce",
-        "offer_count": 378,
-        "avg_price": 2487,
+        "offer_count": 384,
+        "avg_price": 2486,
         "min_price": 750,
         "max_price": 5800
       },
       {
         "name": "Pogodno",
-        "offer_count": 236,
-        "avg_price": 2473,
+        "offer_count": 241,
+        "avg_price": 2471,
         "min_price": 750,
         "max_price": 7999
       },
       {
         "name": "Dąbie",
-        "offer_count": 40,
-        "avg_price": 2449,
+        "offer_count": 41,
+        "avg_price": 2441,
         "min_price": 1200,
         "max_price": 6800
       },
       {
         "name": "Centrum",
-        "offer_count": 1428,
-        "avg_price": 2361,
+        "offer_count": 1449,
+        "avg_price": 2366,
         "min_price": 533,
-        "max_price": 9000
+        "max_price": 12000
       },
       {
         "name": "Słoneczne",
-        "offer_count": 64,
-        "avg_price": 2347,
+        "offer_count": 65,
+        "avg_price": 2349,
         "min_price": 1200,
         "max_price": 6800
-      },
-      {
-        "name": "Świerczewo",
-        "offer_count": 86,
-        "avg_price": 2291,
-        "min_price": 900,
-        "max_price": 3800
       },
       {
         "name": "Bukowe-Klęskowo",
@@ -137,11 +130,11 @@
         "max_price": 3300
       },
       {
-        "name": "Zdroje",
-        "offer_count": 62,
-        "avg_price": 2276,
-        "min_price": 1250,
-        "max_price": 4500
+        "name": "Świerczewo",
+        "offer_count": 88,
+        "avg_price": 2281,
+        "min_price": 900,
+        "max_price": 3800
       },
       {
         "name": "Żelechowa",
@@ -149,6 +142,13 @@
         "avg_price": 2276,
         "min_price": 1600,
         "max_price": 2999
+      },
+      {
+        "name": "Zdroje",
+        "offer_count": 62,
+        "avg_price": 2274,
+        "min_price": 1250,
+        "max_price": 4500
       },
       {
         "name": "Turzyn",
@@ -159,15 +159,15 @@
       },
       {
         "name": "Pomorzany",
-        "offer_count": 344,
-        "avg_price": 2173,
+        "offer_count": 347,
+        "avg_price": 2174,
         "min_price": 580,
         "max_price": 4000
       },
       {
         "name": "Niebuszewo",
-        "offer_count": 340,
-        "avg_price": 2141,
+        "offer_count": 351,
+        "avg_price": 2142,
         "min_price": 750,
         "max_price": 5500
       }
@@ -175,15 +175,15 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 1659,
-        "avg_price": 1951,
+        "offer_count": 1692,
+        "avg_price": 1949,
         "median_price": 1900,
         "avg_area": 29,
         "price_per_m2": 70
       },
       {
         "rooms": 2,
-        "offer_count": 2763,
+        "offer_count": 2809,
         "avg_price": 2481,
         "median_price": 2500,
         "avg_area": 44,
@@ -191,88 +191,88 @@
       },
       {
         "rooms": 3,
-        "offer_count": 969,
-        "avg_price": 2870,
+        "offer_count": 981,
+        "avg_price": 2868,
         "median_price": 2800,
         "avg_area": 62,
         "price_per_m2": 51
       },
       {
         "rooms": 4,
-        "offer_count": 271,
-        "avg_price": 3050,
+        "offer_count": 272,
+        "avg_price": 3045,
         "median_price": 3400,
         "avg_area": 78,
         "price_per_m2": 51
       },
       {
         "rooms": 5,
-        "offer_count": 52,
-        "avg_price": 1885,
+        "offer_count": 54,
+        "avg_price": 2260,
         "median_price": 1050,
-        "avg_area": 96,
-        "price_per_m2": 44
+        "avg_area": 98,
+        "price_per_m2": 50
       }
     ],
     "sources": [
       {
         "source": "olx",
-        "offer_count": 3650,
+        "offer_count": 3709,
         "pct": 60.0
       },
       {
         "source": "otodom",
-        "offer_count": 1486,
-        "pct": 24.4
+        "offer_count": 1514,
+        "pct": 24.5
       },
       {
         "source": "gratka",
         "offer_count": 372,
-        "pct": 6.1
+        "pct": 6.0
       },
       {
         "source": "domiporta",
-        "offer_count": 319,
-        "pct": 5.2
+        "offer_count": 327,
+        "pct": 5.3
       },
       {
         "source": "morizon",
-        "offer_count": 261,
-        "pct": 4.3
+        "offer_count": 262,
+        "pct": 4.2
       }
     ],
     "price_distribution": [
       {
         "price": 500,
-        "count": 335
+        "count": 336
       },
       {
         "price": 1000,
-        "count": 476
+        "count": 483
       },
       {
         "price": 1500,
-        "count": 1085
+        "count": 1106
       },
       {
         "price": 2000,
-        "count": 1743
+        "count": 1775
       },
       {
         "price": 2500,
-        "count": 1495
+        "count": 1519
       },
       {
         "price": 3000,
-        "count": 440
+        "count": 448
       },
       {
         "price": 3500,
-        "count": 234
+        "count": 235
       },
       {
         "price": 4000,
-        "count": 92
+        "count": 91
       },
       {
         "price": 4500,
@@ -280,15 +280,15 @@
       },
       {
         "price": 5000,
-        "count": 29
+        "count": 30
       },
       {
         "price": 5500,
-        "count": 37
+        "count": 36
       },
       {
         "price": 6000,
-        "count": 12
+        "count": 13
       },
       {
         "price": 6500,
@@ -317,19 +317,34 @@
       {
         "price": 11500,
         "count": 1
+      },
+      {
+        "price": 12000,
+        "count": 2
       }
     ],
     "insights": [
       {
-        "type": "room_mix_anomaly",
-        "text": "W Szczecinie kawalerki to 29% aktywnych ofert — 5,3 pp. więcej niż średnia kraju (24%).",
-        "magnitude": 5.302023752691223,
+        "type": "freshness_signal",
+        "text": "104 nowych ofert w Szczecinie w ostatnich 7 dniach — 30% mniej niż średnia 4-tygodniowa.",
+        "magnitude": 29.96632996632997,
         "evidence": {
-          "city_studio_pct": 29.03,
-          "national_studio_pct": 23.73,
-          "delta_pp": 5.3,
-          "city_studio_count": 1659,
-          "city_total": 5714
+          "last_7d_new": 104,
+          "trailing_28d_new": 594,
+          "weekly_avg_28d": 148.5,
+          "delta_pct": -29.97
+        }
+      },
+      {
+        "type": "room_mix_anomaly",
+        "text": "W Szczecinie kawalerki to 29% aktywnych ofert — 5,4 pp. więcej niż średnia kraju (24%).",
+        "magnitude": 5.4241541697877125,
+        "evidence": {
+          "city_studio_pct": 29.13,
+          "national_studio_pct": 23.71,
+          "delta_pp": 5.42,
+          "city_studio_count": 1692,
+          "city_total": 5808
         }
       }
     ]
@@ -337,70 +352,60 @@
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "day_name": "Wt",
-        "new_offers": 17
+        "new_offers": 33
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "day_name": "Sr",
-        "new_offers": 27
+        "new_offers": 26
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "day_name": "Cz",
-        "new_offers": 27
+        "new_offers": 15
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "day_name": "Pt",
+        "new_offers": 16
+      },
+      {
+        "date": "2026-12-19",
+        "day_name": "So",
+        "new_offers": 18
+      },
+      {
+        "date": "2026-12-20",
+        "day_name": "Nd",
         "new_offers": 22
       },
       {
-        "date": "2026-12-12",
-        "day_name": "So",
-        "new_offers": 14
-      },
-      {
-        "date": "2026-12-13",
-        "day_name": "Nd",
-        "new_offers": 24
-      },
-      {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "day_name": "Pn",
-        "new_offers": 7
+        "new_offers": 3
       }
     ],
-    "total_offers": 12383,
-    "active_offers": 6090,
+    "total_offers": 12534,
+    "active_offers": 6186,
     "inactive_offers": 3170,
-    "active_rate_pct": 74,
+    "active_rate_pct": 75,
     "source_activity_7d": [
       {
         "source": "otodom",
-        "count": 60,
-        "daily_avg": 8.6
+        "count": 44,
+        "daily_avg": 6.3
       },
       {
         "source": "olx",
-        "count": 122,
-        "daily_avg": 17.4
-      },
-      {
-        "source": "gratka",
-        "count": 6,
-        "daily_avg": 0.9
-      },
-      {
-        "source": "morizon",
-        "count": 5,
-        "daily_avg": 0.7
+        "count": 102,
+        "daily_avg": 14.6
       },
       {
         "source": "domiporta",
-        "count": 11,
-        "daily_avg": 1.6
+        "count": 12,
+        "daily_avg": 1.7
       }
     ]
   }

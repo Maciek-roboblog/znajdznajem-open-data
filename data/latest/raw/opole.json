@@ -1,10 +1,10 @@
 {
   "report": {
     "city_slug": "opole",
-    "generated_at": "2026-12-14T05:10:53.903574+01:00",
+    "generated_at": "2026-12-21T06:00:15.006419+01:00",
     "observation_mode": "snapshot",
     "data_as_of_basis": "latest_source_change",
-    "data_as_of": "2026-12-14T04:25:31.950606+01:00",
+    "data_as_of": "2026-12-21T05:37:24.868349+01:00",
     "price_sample": {
       "scope": "price_analysis_band",
       "min_price": 500,
@@ -29,8 +29,8 @@
       }
     },
     "overview": {
-      "total_offers": 2421,
-      "avg_price": 1993,
+      "total_offers": 2460,
+      "avg_price": 1995,
       "median_price": 2000,
       "min_price": 500,
       "max_price": 8000,
@@ -41,33 +41,33 @@
     "by_rooms": [
       {
         "rooms": 1,
-        "offer_count": 512,
-        "avg_price": 1835,
+        "offer_count": 517,
+        "avg_price": 1837,
         "median_price": 1850,
         "avg_area": 30,
         "price_per_m2": 66
       },
       {
         "rooms": 2,
-        "offer_count": 1132,
-        "avg_price": 2107,
+        "offer_count": 1156,
+        "avg_price": 2106,
         "median_price": 2100,
         "avg_area": 44,
         "price_per_m2": 50
       },
       {
         "rooms": 3,
-        "offer_count": 475,
-        "avg_price": 2239,
+        "offer_count": 485,
+        "avg_price": 2240,
         "median_price": 2300,
         "avg_area": 59,
         "price_per_m2": 45
       },
       {
         "rooms": 4,
-        "offer_count": 91,
-        "avg_price": 2058,
-        "median_price": 1400,
+        "offer_count": 90,
+        "avg_price": 2038,
+        "median_price": 1375,
         "avg_area": 73,
         "price_per_m2": 45
       },
@@ -83,22 +83,22 @@
     "sources": [
       {
         "source": "olx",
-        "offer_count": 1899,
-        "pct": 78.4
+        "offer_count": 1935,
+        "pct": 78.7
       },
       {
         "source": "otodom",
         "offer_count": 282,
-        "pct": 11.6
+        "pct": 11.5
       },
       {
         "source": "domiporta",
-        "offer_count": 129,
+        "offer_count": 131,
         "pct": 5.3
       },
       {
         "source": "gratka",
-        "offer_count": 64,
+        "offer_count": 65,
         "pct": 2.6
       },
       {
@@ -114,31 +114,31 @@
       },
       {
         "price": 1000,
-        "count": 425
+        "count": 432
       },
       {
         "price": 1500,
-        "count": 584
+        "count": 589
       },
       {
         "price": 2000,
-        "count": 629
+        "count": 648
       },
       {
         "price": 2500,
-        "count": 406
+        "count": 412
       },
       {
         "price": 3000,
-        "count": 116
+        "count": 120
       },
       {
         "price": 3500,
-        "count": 57
+        "count": 56
       },
       {
         "price": 4000,
-        "count": 9
+        "count": 8
       },
       {
         "price": 4500,
@@ -169,77 +169,65 @@
         "count": 1
       }
     ],
-    "insights": [
-      {
-        "type": "freshness_signal",
-        "text": "36 nowych ofert w Opolu w ostatnich 7 dniach — 28% mniej niż średnia 4-tygodniowa.",
-        "magnitude": 28.000000000000004,
-        "evidence": {
-          "last_7d_new": 36,
-          "trailing_28d_new": 200,
-          "weekly_avg_28d": 50.0,
-          "delta_pct": -28.0
-        }
-      }
-    ]
+    "insights": []
   },
   "dynamics": {
     "daily_new_offers": [
       {
-        "date": "2026-12-08",
+        "date": "2026-12-15",
         "day_name": "Wt",
-        "new_offers": 11
+        "new_offers": 12
       },
       {
-        "date": "2026-12-09",
+        "date": "2026-12-16",
         "day_name": "Sr",
-        "new_offers": 9
+        "new_offers": 12
       },
       {
-        "date": "2026-12-10",
+        "date": "2026-12-17",
         "day_name": "Cz",
-        "new_offers": 8
+        "new_offers": 3
       },
       {
-        "date": "2026-12-11",
+        "date": "2026-12-18",
         "day_name": "Pt",
+        "new_offers": 12
+      },
+      {
+        "date": "2026-12-19",
+        "day_name": "So",
+        "new_offers": 4
+      },
+      {
+        "date": "2026-12-20",
+        "day_name": "Nd",
         "new_offers": 7
       },
       {
-        "date": "2026-12-12",
-        "day_name": "So",
-        "new_offers": 8
-      },
-      {
-        "date": "2026-12-13",
-        "day_name": "Nd",
-        "new_offers": 2
-      },
-      {
-        "date": "2026-12-14",
+        "date": "2026-12-21",
         "day_name": "Pn",
-        "new_offers": 1
+        "new_offers": 3
       }
     ],
-    "total_offers": 4665,
-    "active_offers": 2423,
-    "inactive_offers": 900,
+    "total_offers": 4729,
+    "active_offers": 2462,
+    "inactive_offers": 901,
     "active_rate_pct": 81,
     "source_activity_7d": [
       {
         "source": "domiporta",
-        "count": 8,
-        "daily_avg": 1.1
+        "count": 5,
+        "daily_avg": 0.7
       },
       {
         "source": "olx",
-        "count": 40,
-        "daily_avg": 5.7
+        "count": 53,
+        "daily_avg": 7.6
       },
       {
         "source": "otodom",
-        "count": 6,
-        "daily_avg": 0.9
+        "count": 7,
+        "daily_avg": 1.0
       }
     ]
   }
